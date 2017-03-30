@@ -12,7 +12,7 @@ VIDEO: short demonstration of the two alternative outcomes.
 
 2) If Python is not installed on your system, then [download it](https://wiki.python.org/moin/BeginnersGuide/Download) and install it.
 
-3) ???
+3) Study the [Python tutorial](https://docs.python.org/3/tutorial/).
 
-Read [Getting Started](https://www.python.org/about/gettingstarted/).
+TODO: continue from [beginners guide](https://wiki.python.org/moin/BeginnersGuide)
 
