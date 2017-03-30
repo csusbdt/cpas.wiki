@@ -1,8 +1,10 @@
 ## References
 
-* [wxPython](https://www.wxpython.org/)
+* [How to Learn Python](https://wiki.wxpython.org/How%20to%20Learn%20wxPython)
 
 ## Instructions
+
+__TODO__ use [How to Learn Python](https://wiki.wxpython.org/How%20to%20Learn%20wxPython) to develop instructions.
 
 1) Read [What is wxPython?](https://www.wxpython.org/what.php)
 
