@@ -14,8 +14,8 @@ VIDEO: short demonstration of the two alternative outcomes.
 
 (3) Study the [Python tutorial](https://docs.python.org/3/tutorial/).
 
-** 1. Whetting Your Appetite
-** 2. Using the Python Interpreter
+* 1. Whetting Your Appetite
+* 2. Using the Python Interpreter
 
 
 TODO: continue from [beginners guide](https://wiki.python.org/moin/BeginnersGuide)
