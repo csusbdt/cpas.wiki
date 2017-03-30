@@ -10,8 +10,9 @@ If you receive information about the version number and how to access help, then
 
 VIDEO: short demonstration of the two alternative outcomes.
 
-2) If Python is not installed on your system, then install it.
+2) If Python is not installed on your system, then [download it](https://wiki.python.org/moin/BeginnersGuide/Download) and install it.
 
+3) ???
 
 Read [Getting Started](https://www.python.org/about/gettingstarted/).
 
