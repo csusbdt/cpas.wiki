@@ -15,5 +15,5 @@ encryption and security.
 
 ## Activities
 
-* Experiment with [wxPython](https://www.wxpython.org/).
+* [[Experiment with wxWidgets]]
 
