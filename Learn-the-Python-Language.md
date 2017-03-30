@@ -1,2 +1,17 @@
- Read [Getting Started](https://www.python.org/about/gettingstarted/).
+1) Check to see if Python is installed on your computer.
+
+To do this, open a command line window, also call the _terminal window_, and enter the command to run the Python interpreter.
+
+~~~
+python
+~~~
+
+If you receive information about the version number and how to access help, then Python is installed on your system.  If you receive a message saying something to the effect of _command not found_, then Python is probably not installed on your system.
+
+VIDEO: short demonstration of the two alternative outcomes.
+
+2) If Python is not installed on your system, then install it.
+
+
+Read [Getting Started](https://www.python.org/about/gettingstarted/).
 
