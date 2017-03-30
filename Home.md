@@ -16,5 +16,5 @@ encryption and security.
 ## Activities
 
 * [[Learn the Python Language]]
-* [[Experiment with wxWidgets]]
+* [[Experiment with wxPython]]
 
