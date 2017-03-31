@@ -11,4 +11,5 @@ If you receive information about the Python version number and other information
 If Python is not installed on your system, then [download it](https://wiki.python.org/moin/BeginnersGuide/Download) and install it.
 
 * [Windows demonstration video]()
-* [OS X demonstration video]() (Similar to Linux.)
+* [OS X demonstration video]() 
+* Linux is similar to OS X.
