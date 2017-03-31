@@ -10,6 +10,8 @@ Applications to art and scientific data analysis.
 
 ## Activities
 
+* [[Learn the Command Line Interface]] (1 week)
+* [[Install Python]] (0 weeks)
 * [[Learn the Python Language]] (4 weeks)
 * [[Experiment with wxPython]] (2 weeks)
 * [[Experiment with Gimp]] (2 weeks)
