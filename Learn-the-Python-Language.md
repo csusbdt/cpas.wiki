@@ -1,12 +1,12 @@
-1) Check to see if Python is installed on your computer.
+1) Install Python on your computer.
 
-To do this, open a command line window, also call the _terminal window_, and enter the command to run the Python interpreter.
+First, check to see if Python is already installed.  Open a command line window, also call the _terminal window_, and enter the command to run the Python interpreter as follows.
 
 ~~~
 python
 ~~~
 
-If you receive information about the version number and how to access help, then Python is installed on your system.  If you receive a message saying something to the effect of _command not found_, then Python is probably not installed on your system.
+If you receive information about the Python version number and other information, then Python is installed on your system.  If you receive a message saying _command not found_, or something to that effect, then Python is probably not installed on your system.
 
 VIDEO: short demonstration of the two alternative outcomes.
 
