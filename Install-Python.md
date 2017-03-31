@@ -14,9 +14,9 @@ Later version of Mac OS X and many distributions of Linux include Python pre-ins
 python
 ~~~
 
-If you receive information about the Python version number and other information, then Python is installed on your system.
+If it leaves you at the Python command line, signified by 3 _greater than_ symbols, then Python is installed.  You can exit the command line interpreter by holding down the control key and pressing the D key.  (This inserts an _end of file_ character into the command line's input stream.)
 
-If you receive a message saying _command not found_, or something to that effect, then Python is not installed on your system.  In this case, see the [downloads page](https://wiki.python.org/moin/BeginnersGuide/Download) of the Python Beginner's Guide for installation instructions.
+If instead you receive a message saying _command not found_, or something to that effect, then Python is not installed on your system.  See the [downloads page](https://wiki.python.org/moin/BeginnersGuide/Download) of the Python Beginner's Guide for installation instructions.
 
 * [Windows demonstration video]()
 * [OS X demonstration video]() 
