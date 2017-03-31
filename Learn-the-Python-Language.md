@@ -8,13 +8,11 @@ python
 
 If you receive information about the Python version number and other information, then Python is installed on your system.  If you receive a message saying _command not found_, or something to that effect, then Python is probably not installed on your system.
 
-VIDEO: short demonstration of the two alternative outcomes.
+If Python is not installed on your system, then [download it](https://wiki.python.org/moin/BeginnersGuide/Download) and install it.
 
-(2) If Python is not installed on your system, then [download it](https://wiki.python.org/moin/BeginnersGuide/Download) and install it.
+VIDEO: platform-specific checking and installation videos
 
-VIDEO: installation video
-
-(3) Study the [Python tutorial](https://docs.python.org/3/tutorial/).
+(2) Study the [Python tutorial](https://docs.python.org/3/tutorial/).
 
 * 1. Whetting Your Appetite
 * 2. Using the Python Interpreter
