@@ -24,6 +24,14 @@ VIDEO: installation video
     * strings
     * lists
     * flow control
+* [More Control Flow Tools](https://docs.python.org/3/tutorial/controlflow.html)
+* Data Structures
+    * lists
+    * stacks, queues
+    * tuples, sequences
+    * sets
+    * dictionaries
+
 
 TODO: continue from [beginners guide](https://wiki.python.org/moin/BeginnersGuide)
 
