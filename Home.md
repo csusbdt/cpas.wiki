@@ -10,6 +10,8 @@ Applications to art and scientific data analysis.
 
 ## Activities
 
-* [[Learn the Python Language]]
-* [[Experiment with wxPython]]
-
+* [[Learn the Python Language]] (4 weeks)
+* [[Experiment with wxPython]] (2 weeks)
+* [[Experiment with Gimp]] (2 weeks)
+* [[Experiment with SDL2]] (3 weeks)
+* [[Experiment with statistics]] (2 weeks)
