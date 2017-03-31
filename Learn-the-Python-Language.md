@@ -12,11 +12,18 @@ VIDEO: short demonstration of the two alternative outcomes.
 
 (2) If Python is not installed on your system, then [download it](https://wiki.python.org/moin/BeginnersGuide/Download) and install it.
 
+VIDEO: installation video
+
 (3) Study the [Python tutorial](https://docs.python.org/3/tutorial/).
 
 * 1. Whetting Your Appetite
 * 2. Using the Python Interpreter
-
+* 3. An Informal Introduction to Python
+    * the interactive prompt
+    * numbers
+    * strings
+    * lists
+    * flow control
 
 TODO: continue from [beginners guide](https://wiki.python.org/moin/BeginnersGuide)
 
