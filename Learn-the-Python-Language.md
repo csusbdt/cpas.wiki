@@ -12,11 +12,11 @@ Study [Data Structures](https://docs.python.org/3/tutorial/datastructures.html).
 * sets
 * dictionaries
 
-Study [Modules](https://docs.python.org/3/tutorial/modules.html).
+Study [Modules](https://docs.python.org/3/tutorial/modules.html). (1/2 week)
 
 Describe the function of the _global symbol_ table in a Python module.
 
-Study [Input and Output](https://docs.python.org/3/tutorial/inputoutput.html).
+Study [Input and Output](https://docs.python.org/3/tutorial/inputoutput.html). (1 week)
 
 Generate an image file from code.
 
