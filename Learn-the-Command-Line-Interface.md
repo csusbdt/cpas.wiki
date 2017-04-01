@@ -84,9 +84,10 @@ At the Python command line, enter the following string expressions and observe w
 
 Perform additional experiments to strengthen your understanding of strings.
 
-At the Python command line, enter the following lines and observe what happens.
+At the Python command line, enter the following 2 lines and observe what happens.
 
 ~~~
+"Dear John,\nGood bye.\nLove Alice"
 print("Dear John,\nGood bye.\nLove Alice")
 ~~~
 
