@@ -46,7 +46,7 @@ python
 
 You can recognize the Python command line by the prompt `>>>`.
 
-At the command line, enter the following mathematical expressions and observe what happens.
+At the Python command line, enter the following mathematical expressions and observe what happens.  (Do not type the prompt `>>>`.)
 
 ~~~
 >>> 2 + 3
@@ -58,3 +58,5 @@ At the command line, enter the following mathematical expressions and observe wh
 ~~~
 
 Explain in writing what each of these expressions do.
+
+Be prepared to answer quiz questions on these activities.
