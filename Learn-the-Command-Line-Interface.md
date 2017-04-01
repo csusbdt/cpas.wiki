@@ -26,7 +26,7 @@ __command history__
 
 Another helpful feature is called _command history_. This feature allows you to access a record of commands that you previously entered. Use the up and down arrow keys to scroll through the command history. Press enter at any previously entered command to run it again.
 
-Tasks:
+__Instructions:__
 
 1. In your home directory, create a folder named `cse0101`.
 2. Change the working directory to `~/cse0101`.
@@ -44,3 +44,17 @@ Start the command line interpreter by entering _python_ on the command line.
 python
 ~~~
 
+You can recognize the Python command line by the prompt `>>>`.
+
+At the command line, enter the following mathematical expressions and observe what happens.
+
+~~~
+>>> 2 + 3
+>>> 2 * 3
+>>> 2 / 3
+>>> 2 // 3
+>>> 2 ** 3
+>>> 2 % 3
+~~~
+
+Explain in writing what each of these expressions do.
