@@ -63,11 +63,13 @@ At the Python command line, enter the following mathematical expressions and obs
 
 Explain in writing what each of these expressions do.
 
-At the Python command line, enter the following expressions and observe what happens.
+Variables are labels that identify values.  The assignment operator `=` changes the value assigned to a variable. The following lines of Python code contain variables.  At the Python command line, enter these lines and observe what happens.
 
 ~~~
 >>> width = 2
 >>> height = 3
+>>> width * height
+>>> width = 4
 >>> width * height
 ~~~
 
@@ -82,8 +84,6 @@ At the Python command line, enter the following string expressions and observe w
 >>> 'Bob\'s villa.'
 ~~~
 
-Perform additional experiments to strengthen your understanding of strings.
-
 At the Python command line, enter the following 2 lines and observe what happens.
 
 ~~~
@@ -92,6 +92,8 @@ print("Dear John,\nGood bye.\nLove Alice")
 ~~~
 
 Explain what the character sequence `\n` represents.
+
+Perform additional experiments to strengthen your understanding of strings.
 
 Input an end-of-file character by entering Ctrl-D to exit the Python command line interpreter.
 
