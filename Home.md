@@ -12,8 +12,10 @@ Applications to art and scientific data analysis.
 
 * [[Install Python]] (0 weeks)
 * [[Learn the Command Line Interface]] (1 week)
-* [[Learn the Python Language]] (4 weeks)
+* [[Learn the Python Language]] (8 weeks)
 * [[Experiment with wxPython]] (2 weeks)
+* [[Experiment with Statistics]] (2 weeks)
+
 * [[Experiment with Gimp]] (2 weeks)
+* [[Exploring the Mandlebrot Set]] (2 weeks)
 * [[Experiment with SDL2]] (3 weeks)
-* [[Experiment with statistics]] (2 weeks)
