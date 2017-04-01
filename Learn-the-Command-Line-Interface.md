@@ -63,6 +63,27 @@ At the Python command line, enter the following mathematical expressions and obs
 
 Explain in writing what each of these expressions do.
 
+At the Python command line, enter the following expressions and observe what happens.
+
+~~~
+>>> width = 2
+>>> height = 3
+>>> width * height
+~~~
+
+Explain in writing what each of these expressions do.
+
+At the Python command line, enter the following string expressions and observe what happens.
+
+~~~
+>>> 'Alice says hi.'
+>>> 'Alice says "hi."'
+>>> 'Alice says ' + '"hi."'
+>>> 'Bob\'s villa.'
+~~~
+
+Perform additional experiments to strengthen your understanding of strings.
+
 Input an end-of-file character by entering Ctrl-D to exit the Python command line interpreter.
 
 Be prepared to answer quiz questions on these activities.
