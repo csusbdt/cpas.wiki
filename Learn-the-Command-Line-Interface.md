@@ -30,6 +30,8 @@ __command history__
 
 Another helpful feature is called _command history_. This feature allows you to access a record of commands that you previously entered. Use the up and down arrow keys to scroll through the command history. Press enter at any previously entered command to run it again.
 
+The interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line) is a good place to learn about the Unix command line, although the tutorial covers topics beyond those required by this course.  Whether you use this resource or not, you need to learn how the above Unix commands work in your system.
+
 __Instructions:__
 
 1. In your home directory, create a folder named `cse0101`.
