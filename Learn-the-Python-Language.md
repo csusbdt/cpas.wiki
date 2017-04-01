@@ -5,11 +5,12 @@ Study [An Informal Introduction to Python](https://docs.python.org/3/tutorial/in
 Study [More Control Flow Tools](https://docs.python.org/3/tutorial/controlflow.html). (1 week)
 
 Study [Data Structures](https://docs.python.org/3/tutorial/datastructures.html). (1 week)
-    * lists
-    * stacks, queues
-    * tuples, sequences
-    * sets
-    * dictionaries
+
+* lists
+* stacks, queues
+* tuples, sequences
+* sets
+* dictionaries
 
 Study [Modules](https://docs.python.org/3/tutorial/modules.html).
 
