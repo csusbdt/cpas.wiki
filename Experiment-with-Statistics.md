@@ -21,4 +21,4 @@ Experiment with different values for _lambda_ to see the effects.
 
 After getting the basic animation code running, re-write your code so that when a raindrop hits the flat surface, it will be visible only for a short time before disappearing through evaporation.  Experiment with different evaporation times.
 
-Extend your program further by making the evaporation times normally distributed.
+Extend your program further by making the evaporation times normally distributed.  Does this added work produce an animation that is more convincing?
