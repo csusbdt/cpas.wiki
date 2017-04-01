@@ -88,11 +88,15 @@ At the Python command line, enter the following string expressions and observe w
 >>> 'Bob\'s villa.'
 ~~~
 
-Explain what the following lines of Python code do.
+Explain what the following expressions do.
 
 ~~~
 s = 'Hello Bono.'
-print(s[0:4] + ' ' + s[8:10])
+s[0]
+s[1]
+s[2]
+s[0:4]
+s[8:10]
 ~~~
 
 At the Python command line, enter the following 2 lines and observe what happens.
