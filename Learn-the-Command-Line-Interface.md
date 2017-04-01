@@ -26,34 +26,21 @@ __command history__
 
 Another helpful feature is called _command history_. This feature allows you to access a record of commands that you previously entered. Use the up and down arrow keys to scroll through the command history. Press enter at any previously entered command to run it again.
 
+Tasks:
+
+1. In your home directory, create a folder named _cse0101_.
+2. Change the working directory to `~/cse0101`.
+3. Use a text editor to create a file named hello.py under `~/cse0101` to contain the single line `print "hi"`
+4. Run the python script with the command `python hi.py`.
+5. Copy `hi.py` to `bye.py`.  Change `bye.py` so that it prints _bye_ instead of _hi_.
+6. Create a subfolder under `~/cse0101` named `lab1` and move `hi.py` and `bye.py` into it.
+7. Continue to practice file system commands by devising your own experiments.
+
 ### Experience Working Python
 
-
-TODO from here
-
-This section explains how to write, compile and run a simple C++ console program in your remote Cloud9 workspace. The program is called a _hello program_ because when it runs, it prints _hello_.
-
-Create a file named _hello.cpp_ in your Cloud9 workspace and fill it with the following contents.
+Start the command line interpreter by entering _python_ on the command line.
 
 ~~~
-#include <iostream>
-
-using namespace std;
-
-int main(int argc, char * args[]) {
-    cout << "hello\n";
-    return 0;
-}
+python
 ~~~
 
-From a Cloud9 terminal window, run the following command to compile _hello.cpp_.
-
-~~~
-c++ hello.cpp
-~~~
-
-The above command generates an executable file named _a.out_. To run this file, issue the following from the command line.
-
-~~~
-./a.out
-~~~
