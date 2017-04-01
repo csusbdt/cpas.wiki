@@ -2,17 +2,23 @@ Write a program that simulates raindrops failing on a flat surface.
 
 Assume that the average number raindrops appearing in a unit of time is constant across all time and the appearance of one raindrop does not influence the likelihood of the appear of any other raindrop.  Under these assumptions, the time between successive raindrops follows an exponential distribution.  
 
-If we let _lamda_ represent the average number of raindrops that appear in a unit of time, then the following expression can be used to produce a random time to the next raindrop.
+If we let _lambda_ represent the average number of raindrops that appear in a unit of time, then `random.expovariate(1/lambda)` will produce times to the next raindrop that appear random and occur lambda times per second on average.  The following is an example of its use in a program.
 
 ~~~
 import random
 
-lamda = 1.0  # average number of raindrops per second
+lambda = 1.0  # average number of raindrops per second
 
-print(random.expovariate(lamda))
-print(random.expovariate(lamda))
-print(random.expovariate(lamda))
-print(random.expovariate(lamda))
+print(random.expovariate(1/lambda))
+print(random.expovariate(1/lambda))
+print(random.expovariate(1/lambda))
+print(random.expovariate(1/lambda))
 ~~~
 
- 
+After determining the time to the next raindrop, you need to determine a random position on the screen to display a dot to represent the raindrop appearing on the flat surface.  For this purpose, you should use one of the other functions of the random module to compute random x and y coordinates.
+
+Experiment with different values for _lambda_ to see the effects.
+
+After getting the basic animation code running, re-write your code so that when a raindrop hits the flat surface, it will be visible only for a short time before disappearing through evaporation.  Experiment with different evaporation times.
+
+Extend your program further by making the evaporation times normally distributed.
