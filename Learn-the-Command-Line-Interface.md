@@ -84,6 +84,14 @@ At the Python command line, enter the following string expressions and observe w
 
 Perform additional experiments to strengthen your understanding of strings.
 
+At the Python command line, enter the following lines and observe what happens.
+
+~~~
+print("Dear John,\nGood bye.\nLove Alice")
+~~~
+
+Explain what the character sequence `\n` represents.
+
 Input an end-of-file character by entering Ctrl-D to exit the Python command line interpreter.
 
 Be prepared to answer quiz questions on these activities.
