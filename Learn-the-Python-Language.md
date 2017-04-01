@@ -1,4 +1,9 @@
-The following instructions were derived from the [Python tutorial](https://docs.python.org/3/tutorial/).
+## References
+
+* [beginners guide](https://wiki.python.org/moin/BeginnersGuide)
+* The [Python tutorial](https://docs.python.org/3/tutorial/)
+
+## Assignments
 
 Study [An Informal Introduction to Python](https://docs.python.org/3/tutorial/introduction.html). (1 week)
 
@@ -28,6 +33,7 @@ Study [Classes](https://docs.python.org/3/tutorial/classes.html).  (2 weeks)
 
 Use classes to re-organize your image generation code into an object-oriented design.
 
+Study [Brief Tour of the Standard Library](https://docs.python.org/3/tutorial/stdlib.html).  (1/2 week)
 
-TODO: continue from [beginners guide](https://wiki.python.org/moin/BeginnersGuide)
+Total: 8 weeks
 
