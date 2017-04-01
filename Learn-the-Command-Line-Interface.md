@@ -61,4 +61,6 @@ At the Python command line, enter the following mathematical expressions and obs
 
 Explain in writing what each of these expressions do.
 
+Input an end-of-file character by entering Ctrl-D to exit the Python command line interpreter.
+
 Be prepared to answer quiz questions on these activities.
