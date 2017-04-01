@@ -28,12 +28,12 @@ Another helpful feature is called _command history_. This feature allows you to 
 
 Tasks:
 
-1. In your home directory, create a folder named _cse0101_.
-2. Change the working directory to _~/cse0101_.
-3. Use a text editor to create a file named _hello.py_ under _~/cse0101_ to contain the single line `print "hi"`
+1. In your home directory, create a folder named `cse0101`.
+2. Change the working directory to `~/cse0101`.
+3. Use a text editor to create a file named `hello.py` under `~/cse0101` to contain the single line `print "hi"`
 4. Run the python script with the command `python hi.py`.
-5. Copy _hi.py_ to _bye.py_.  Change _bye.py_ so that it prints _bye_ instead of _hi_.
-6. Create a subfolder under `~/cse0101` named `lab1` and move `hi.py` and `bye.py` into it.
+5. Create a copy of hi.py named _bye.py_.  Change bye.py so that it prints _bye_ instead of _hi_.
+6. Create a subfolder under `~/cse0101` named `lab1` and move hi.py and bye.py into it.
 7. Continue to practice file system commands by devising your own experiments.
 
 ### Experience Working Python
