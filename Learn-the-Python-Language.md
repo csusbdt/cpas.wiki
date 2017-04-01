@@ -20,6 +20,10 @@ Study [Input and Output](https://docs.python.org/3/tutorial/inputoutput.html). (
 
 Generate an image file from code.
 
+Study [Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html). (1 week)
+
+Add exception handling to your image file generation code.
+
 
 TODO: continue from [beginners guide](https://wiki.python.org/moin/BeginnersGuide)
 
