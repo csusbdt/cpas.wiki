@@ -1,7 +1,5 @@
 The following instructions were derived from the [Python tutorial](https://docs.python.org/3/tutorial/).
 
-* Whetting Your Appetite
-* Using the Python Interpreter
 * An Informal Introduction to Python
     * the interactive prompt
     * numbers
