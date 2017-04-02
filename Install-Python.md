@@ -24,6 +24,8 @@ If instead you receive a message saying _command not found_, or something to tha
 
 ## How I installed Python3 alongside pre-installed Python 2
 
+I already had Xcode installed, so I didn't need to do this.  If you do not have Xcode, then you should install it from the App Store.  It's free.  I believe the Xcode command line tools are now installed by default. You could heck this by entering `C++` at the command line; if it reports _command not found_, then you need to install the Xcode command line tools.
+
 I followed [Install Python 3 on Mac OS X and use virtualenv and virtualenvwrapper](http://www.marinamele.com/2014/07/install-python3-on-mac-os-x-and-use-virtualenv-and-virtualenvwrapper.html).  The following is a summary of the commands I issued to get this done.
 
 First, I entered `brew` at the command line to see if I had Brew already installed.  I didn't, so I installed brew with the following command.
