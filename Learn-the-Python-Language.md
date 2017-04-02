@@ -33,7 +33,9 @@ Study [Classes](https://docs.python.org/3/tutorial/classes.html).  (2 weeks)
 
 Use classes to re-organize your image generation code into an object-oriented design.
 
-Study [Brief Tour of the Standard Library](https://docs.python.org/3/tutorial/stdlib.html).  (1/2 week)
+Study [10. Brief Tour of the Standard Library](https://docs.python.org/3/tutorial/stdlib.html).  (1/2 week) <br>
+Study [11. Brief Tour of the Standard Library — Part II](https://docs.python.org/3/tutorial/stdlib2.html).  (1/2 week) <br>
 
-Total: 8 weeks
+
+Total: 9 weeks
 
