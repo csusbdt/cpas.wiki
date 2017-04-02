@@ -15,6 +15,7 @@ Applications to art and scientific data analysis.
 * [[Learn the Python Language]] (8 weeks)
 * [[Experiment with wxPython]] (2 weeks)
 * [[Experiment with Statistics]] (2 weeks)
+* [[Experiment with Blender]] (2 weeks)
 
 * [[Experiment with Gimp]] (2 weeks)
 * <s>[[Exploring the Mandlebrot Set]] (2 weeks)</s>
