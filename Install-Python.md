@@ -22,7 +22,7 @@ If instead you receive a message saying _command not found_, or something to tha
 * [OS X demonstration video]() 
 * Linux is similar to OS X.
 
-## How I installed Python3 alongside pre-installed Python 2 in Mac OS X
+## How I installed Python3 in Mac OS X to exist alongside pre-installed Python 2
 
 I already had Xcode installed, so I didn't need to do this.  If you do not have Xcode, then you should install it from the App Store.  It's free.  I believe the command line tools are now installed by default. To be safe, you can also run `xcode-select --install` to install the command line tools.
 
