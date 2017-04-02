@@ -12,6 +12,15 @@ We can write to the console window from inside Python scripts.
 
 This is how to run scripts that produce image or video files.  Note that argument order is significant.
 
+Here is an example of a command to generate video.
+
+~~~
+blender --background --enable-autoexec myanim.blend --render-anim
+~~~
+
+The _--enable-autoexec_ option will run initialization scripts in myanim.blend.
+
+
 [Scripting & Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
 
 CONTINUE FROM HERE
