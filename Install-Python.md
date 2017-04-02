@@ -22,7 +22,7 @@ If instead you receive a message saying _command not found_, or something to tha
 * [OS X demonstration video]() 
 * Linux is similar to OS X.
 
-## How I installed Python3 alongside pre-installed Python 2
+## How I installed Python3 alongside pre-installed Python 2 in Mac OS X
 
 I already had Xcode installed, so I didn't need to do this.  If you do not have Xcode, then you should install it from the App Store.  It's free.  I believe the Xcode command line tools are now installed by default. You could heck this by entering `C++` at the command line; if it reports _command not found_, then you need to install the Xcode command line tools.
 
