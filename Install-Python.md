@@ -28,10 +28,16 @@ I already had Xcode installed, so I didn't need to do this.  If you do not have 
 
 I followed [Install Python 3 on Mac OS X and use virtualenv and virtualenvwrapper](http://www.marinamele.com/2014/07/install-python3-on-mac-os-x-and-use-virtualenv-and-virtualenvwrapper.html).  The following is a summary of the commands I issued to get this done.
 
-First, I entered `brew` at the command line to see if I had Brew already installed.  I didn't, so I installed brew with the following command.
+First, I entered `brew` at the command line to see if I had Brew already installed.  The command wasn't found, so I installed brew with the following command.
 
 ~~~
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+~~~
+
+Now, you can run python3 with the following command.
+
+~~~
+python3
 ~~~
 
 
