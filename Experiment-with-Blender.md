@@ -4,15 +4,11 @@
 
 Top-level starting point of Blender documentation.
 
-[Command Line Introduction](https://docs.blender.org/manual/en/dev/advanced/command_line/introduction.html)
+[Blender Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html)
 
 We can write to the console window from inside Python scripts.
 
-[Command Line Arguments](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html)
-
-This is how to run scripts that produce image or video files.  Note that argument order is significant.
-
-Here is an example of a command to generate video.
+Here is an example of using the command line to render an animation.
 
 ~~~
 blender --background --enable-autoexec myanim.blend --render-anim
@@ -20,12 +16,14 @@ blender --background --enable-autoexec myanim.blend --render-anim
 
 The _--enable-autoexec_ option will run initialization scripts in myanim.blend.
 
-I want to define an Application Template to use when creating scripting projects.  Read [Application Templates](https://docs.blender.org/manual/en/dev/advanced/app_templates.html).
+NOTE: Argument order on the Blender command line is significant.  See documentation on this.
 
-
-[Scripting & Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
+I would like to define an Application Template to use when creating scripting projects.  See [Application Templates](https://docs.blender.org/manual/en/dev/advanced/app_templates.html) for more info.  Not sure I will get to this.
 
 CONTINUE FROM HERE
+Look at game engine.
+
+[Scripting & Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
 
 []()
 []()
