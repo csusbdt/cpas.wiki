@@ -13,5 +13,5 @@ Applications to art and scientific data analysis.
 * [[Install Python]] (0 weeks)
 * [[Learn the Command Line Interface]] (1 week)
 * [[Learn the Python Language]] (9 weeks)
-* [[Experiment with Simulation]] (1 week) expand to include scientific data analysis
-* [[Experiment with Blender]] (3 weeks)
+* [[Experiment with Simulation]] (1 week) 
+* [[Experiment with Virtual Reality]] (3 weeks)
