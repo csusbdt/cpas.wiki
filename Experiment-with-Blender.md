@@ -20,6 +20,8 @@ blender --background --enable-autoexec myanim.blend --render-anim
 
 The _--enable-autoexec_ option will run initialization scripts in myanim.blend.
 
+I want to define an Application Template to use when creating scripting projects.  Read [Application Templates](https://docs.blender.org/manual/en/dev/advanced/app_templates.html).
+
 
 [Scripting & Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
 
