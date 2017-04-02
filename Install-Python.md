@@ -24,11 +24,9 @@ If instead you receive a message saying _command not found_, or something to tha
 
 ## How I installed Python3 in Mac OS X to exist alongside pre-installed Python 2
 
-I already had Xcode installed, so I didn't need to do this.  If you do not have Xcode, then you should install it from the App Store.  It's free.  I believe the command line tools are now installed by default. To be safe, you can also run `xcode-select --install` to install the command line tools.
+The command line tools from Xcode are needed.  If you do not have Xcode, then you should install it from the App Store. After installing Xcode, run `xcode-select --install` in the terminal command line to install the command line tools.
 
-I followed [Install Python 3 on Mac OS X and use virtualenv and virtualenvwrapper](http://www.marinamele.com/2014/07/install-python3-on-mac-os-x-and-use-virtualenv-and-virtualenvwrapper.html).  The following is a summary of the commands I issued to get this done.
-
-First, I entered `brew` at the command line to see if I had Brew already installed.  The command wasn't found, so I installed brew with the following command.
+I entered `brew` at the command line to see if I had Brew already installed.  The command wasn't found, so I installed brew with the following command.
 
 ~~~
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
@@ -39,4 +37,3 @@ Now, you can run python3 with the following command.
 ~~~
 python3
 ~~~
-
