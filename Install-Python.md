@@ -22,11 +22,13 @@ If instead you receive a message saying _command not found_, or something to tha
 * [OS X demonstration video]() 
 * Linux is similar to OS X.
 
-## How I installed Python3 in Mac OS X to exist alongside pre-installed Python 2
+## How to install Python3 in Mac OS X to exist alongside pre-installed Python 2
 
-The command line tools from Xcode are needed.  If you do not have Xcode, then you should install it from the App Store. After installing Xcode, run `xcode-select --install` in the terminal command line to install the command line tools.
+The command line tools from Xcode are needed.  If you do not have Xcode, then you should install it from the App Store.
 
-I entered `brew` at the command line to see if I had Brew already installed.  The command wasn't found, so I installed brew with the following command.
+After installing Xcode, run `xcode-select --install` in the terminal command line to install the command line tools.
+
+You need to install Brew.  Enter `brew` at the command line to see if you have Brew already installed.  If the command isn't found, instal it with the following command.
 
 ~~~
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
