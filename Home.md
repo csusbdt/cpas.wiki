@@ -1,6 +1,6 @@
 ## Course title and description
 
-_CSE 0101 Computer Programming for the Arts and Sciences_
+_CSE 1010 Computer Programming for the Arts and Sciences_
 
 Students learn to code using a scripting language such as Python or Javascript.
 Language syntax, basic data types, control flow, functions, classes, data structures.
