@@ -40,16 +40,3 @@ Now, you can run python3 with the following command.
 python3
 ~~~
 
-I created a virtual environment with the following command.
-
-~~~
-python3 -m venv myenv
-~~~
-
-This created a folder named _myenv_ in the current directory.
-
-I read [28.3. venv — Creation of virtual environments](https://docs.python.org/3/library/venv.html).
-
-
-
-
