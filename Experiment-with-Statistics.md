@@ -1,5 +1,6 @@
 ## Reference
 
+* [Exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution)
 * [9.6. random — Generate pseudo-random numbers](https://docs.python.org/3/library/random.html#module-random)
 
 ## Instructions
