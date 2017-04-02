@@ -25,5 +25,8 @@ Look at game engine.
 
 [Scripting & Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
 
+[Modeling](https://docs.blender.org/manual/en/dev/modeling/index.html)
+
 []()
+
 []()
