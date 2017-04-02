@@ -1,3 +1,9 @@
+## Reference
+
+* [9.6. random — Generate pseudo-random numbers](https://docs.python.org/3/library/random.html#module-random)
+
+## Instructions
+
 Write a program that simulates raindrops failing on a flat surface. 
 
 Assume that the average number raindrops appearing in a unit of time is constant across all time and the appearance of one raindrop does not influence the likelihood of the appear of any other raindrop.  Under these assumptions, the time between successive raindrops follows an exponential distribution.  
