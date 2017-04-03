@@ -37,11 +37,9 @@ double randomDouble(double a = 0, double b = 1) {
 	return a + (b - a) * rand() / (double) RAND_MAX;
 }
 
-const int N = 12;
-
 double normal(double mean = 0, double std = 1) {
 	double x = 0;
-	for (unsigned int i = 0; i < N; ++i) {
+	for (unsigned int i = 0; i < 12 /* or larger */; ++i) {
 		x += randomDouble() - .5;
 	}
 	return mean + std * x;
