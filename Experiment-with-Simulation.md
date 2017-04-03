@@ -33,11 +33,11 @@ Extend your program further by making the evaporation times normally distributed
 Experiment with the following approach to generating values that are Normally distributed.  The code is in C++ so you'll need to convert it to Python.
 
 ~~~
-const int N = 12;
-
 double randomDouble(double a = 0, double b = 1) {
 	return a + (b - a) * rand() / (double) RAND_MAX;
 }
+
+const int N = 12;
 
 double normal(double mean = 0, double std = 1) {
 	double x = 0;
