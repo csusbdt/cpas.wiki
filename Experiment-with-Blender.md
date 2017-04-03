@@ -25,9 +25,9 @@ Look at game engine.
 
 [Scripting & Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
 
-[Modeling](https://docs.blender.org/manual/en/dev/modeling/index.html)
+[Modeling](https://docs.blender.org/manual/en/dev/modeling/index.html) Read partially.
 
-[Data System](https://docs.blender.org/manual/en/dev/data_system/index.html)
+[Data System](https://docs.blender.org/manual/en/dev/data_system/index.html) Read more carefully.
 
 []()
 
