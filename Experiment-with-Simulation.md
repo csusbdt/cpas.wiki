@@ -29,3 +29,16 @@ Experiment with different values for _lambda_ to see the effects.
 After getting the basic animation code running, re-write your code so that when a raindrop hits the flat surface, it will be visible only for a short time before disappearing through evaporation.  Experiment with different evaporation times.
 
 Extend your program further by making the evaporation times normally distributed.  Does this added work produce an animation that is more convincing?
+
+Experiment with the following approach to generating values that are Normally distributed.  The code is in C++ so you'll need to convert it to Python.
+
+~~~
+double normal(double mean = 0, double std = 1) {
+	double x = 0;
+	for (unsigned int i = 0; i < 12; ++i) {
+		x += randomDouble();
+	}
+	x = x - 6;
+	return mean + std * x;
+}
+~~~
