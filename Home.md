@@ -14,4 +14,4 @@ Applications to art and scientific data analysis.
 * [[Learn the Command Line Interface]] (1 week)
 * [[Learn the Python Language]] (9 weeks)
 * [[Experiment with Simulation]] (1 week) 
-* [[Experiment with Virtual Reality]] (3 weeks)
+* [[Experiment with 3D]] (3 weeks)
