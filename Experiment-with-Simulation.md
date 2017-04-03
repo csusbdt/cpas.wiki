@@ -33,12 +33,19 @@ Extend your program further by making the evaporation times normally distributed
 Experiment with the following approach to generating values that are Normally distributed.  The code is in C++ so you'll need to convert it to Python.
 
 ~~~
+const int N = 12;
+
+double randomDouble(double a = 0, double b = 1) {
+	return a + (b - a) * rand() / (double) RAND_MAX;
+}
+
 double normal(double mean = 0, double std = 1) {
 	double x = 0;
-	for (unsigned int i = 0; i < 12; ++i) {
-		x += randomDouble();
+	for (unsigned int i = 0; i < N; ++i) {
+		x += randomDouble() - .5;
 	}
-	x = x - 6;
 	return mean + std * x;
 }
 ~~~
+
+Research the Internet to see if you can find a similarly simple approach to generating start times that follow an exponential distribution.
