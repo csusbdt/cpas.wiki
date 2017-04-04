@@ -3,7 +3,7 @@
 * [Exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution)
 * [9.6. random — Generate pseudo-random numbers](https://docs.python.org/3/library/random.html#module-random)
 
-## Instructions
+## Raindrops
 
 Write a program that simulates raindrops failing on a flat surface. 
 
@@ -47,3 +47,9 @@ double normal(double mean = 0, double std = 1) {
 ~~~
 
 Research the Internet to see if you can find a similarly simple approach to generating start times that follow an exponential distribution.
+
+## Game of Life
+
+See [John Conway's Game of Life](https://bitstorm.org/gameoflife/).  Write a program that progresses from a fixed initial pattern.
+
+Add the ability for the user to pause, start, stop and modify the pattern of cells.
