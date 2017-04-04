@@ -8,7 +8,7 @@ Students learn to code using a scripting language such as Python or Javascript.
 Language syntax, basic data types, control flow, functions, classes, data structures.
 Command line and graphical user interfaces, application programming interfaces (APIs).
 Automation of data processing tasks.
-(3 hours lecture activity)
+(3 hours activity)
 
 ## Activities
 
