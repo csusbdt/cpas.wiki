@@ -7,7 +7,7 @@
 
 Write a program that simulates raindrops failing on a flat surface. 
 
-Assume that the average number raindrops appearing in a unit of time is constant across all time and the appearance of one raindrop does not influence the likelihood of the appear of any other raindrop.  Under these assumptions, the time between successive raindrops follows an exponential distribution.  
+The time between successive raindrops probably follows an exponential distribution, meaning that the average number raindrops appearing in a unit of time is constant across all time and the appearance of one raindrop does not influence the likelihood of the appearance of any other raindrop.
 
 If we let _lambda_ represent the average number of raindrops that appear in a unit of time, then `random.expovariate(1/lambda)` will produce times to the next raindrop that appear random and occur lambda times per second on average.  The following is an example of its use in a program.
 
