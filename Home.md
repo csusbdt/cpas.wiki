@@ -1,6 +1,7 @@
 ## Course title and description
 
 <s>_CSE 1010 Computer Programming for the Arts and Sciences_</s>
+
 _CSE 1010 Computer Programming for the Arts and Sciences_
 
 Students learn to code using a scripting language such as Python or Javascript.
