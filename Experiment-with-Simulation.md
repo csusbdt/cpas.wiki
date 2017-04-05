@@ -7,9 +7,9 @@
 
 Write a program that simulates raindrops hitting a flat surface. 
 
-Represent the appearance of a raindrop by drawing a small disk on the screen.  Start by having the raindrops fall at some rate such as 2 drops per second. This means your program needs to draw a new disk every .5 seconds.
+Represent the appearance of a raindrop by drawing a small dot on the screen.  Start by having the raindrops fall at some rate such as 2 drops per second. This means your program needs to draw a new dot every .5 seconds.
 
-You can use the uniform function of the random package to generate random values that are restricted to an interval.  The following is an example of how to use this function to generate a random x value between 0 and 300.
+You need to determine a random position on the screen to display the dot. For this purpose, you can use the uniform function of the random package to generate random values that are restricted to an interval.  The following is an example of how to use this function to generate a random x value between 0 and 300.
 
 ~~~
 x = random.uniform(0, 300)
@@ -18,10 +18,6 @@ x = random.uniform(0, 300)
 After you get the basic animation working, extend your code so that each disk lives for a certain amount of time.  After a fallen raindrop has lived for this amount of time, stop drawing its disk.
 
 REWRITE FROM HERE DOWN
-
-
-
-After determining the time to the next raindrop, you need to determine a random position on the screen to display a dot to represent the raindrop appearing on the flat surface.  For this purpose, you should use one of the other functions of the random module to compute random x and y coordinates.
 
 The time between successive raindrops probably follows an exponential distribution, meaning that the average number raindrops appearing in a unit of time is constant across all time and the appearance of one raindrop does not influence the likelihood of the appearance of any other raindrop.
 
