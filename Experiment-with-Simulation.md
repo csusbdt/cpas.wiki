@@ -30,23 +30,11 @@ After getting the basic animation code running, re-write your code so that when 
 
 Extend your program further by making the evaporation times normally distributed.  Does this added work produce an animation that is more convincing?
 
-Experiment with the following approach to generating values that are Normally distributed.  The code is in C++ so you'll need to convert it to Python.
+You can use the normalvariate function of the random package to generate values that follow from a normal distribution.
 
 ~~~
-double randomDouble(double a = 0, double b = 1) {
-	return a + (b - a) * rand() / (double) RAND_MAX;
-}
-
-double normal(double mean = 0, double std = 1) {
-	double x = 0;
-	for (unsigned int i = 0; i < 12 /* or larger */; ++i) {
-		x += randomDouble() - .5;
-	}
-	return mean + std * x;
-}
+random.normalvariate(mean, std_dev)
 ~~~
-
-Research the Internet to see if you can find a similarly simple approach to generating start times that follow an exponential distribution.
 
 ## Game of Life
 
