@@ -10,15 +10,19 @@ automation experiments in one or more contexts.
 
 ## Activities
 
+Do 10 weeks of core activities.
+
 __Core activities__
 
 * [[Install Python]] (0 weeks)
 * [[Learn the Command Line Interface]] (1 week)
 * [[Learn the Python Language]] (9 weeks)
 
+Do 5 weeks of elective activities.
+
 __Elective activities__
 
 * [[Experiment with Simulation]] (1 week) 
 * [[Experiment with 3D]] (3 weeks)
-* [[Experiment with Web Page Generation]] (? week)
+* [[Experiment with Web Page Generation]] (2 weeks)
 
