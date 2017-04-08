@@ -4,19 +4,48 @@ Complete the [[Experiment with HTML]] activity.  (1 week)
 
 ## Instructions
 
-__Develop a process that transforms textual or numeric data into a website.__
-__Write a Python script that implements this process.__ (1 week)
+__Write a Python script that transforms textual or numeric data into a website.__ (1 week)
 
-Install a Markdown library.  The following are 2 possibilities.
+Your solution should avoid duplication of data and code.
 
-Possibility 1: [Python-Markdown](https://pythonhosted.org/Markdown/]
+Hints:
 
-Determine and follow an installation process described in [Python-Markdown installation](https://pythonhosted.org/Markdown/install.html].
+Install the Python-based markdown conversion library
+[Python-Markdown](http://pythonhosted.org/Markdown/index.html).
+I forked the original project to make one small modification:
+I have the wikilinks extension use dashes instead of underscores.
+I did this to better match the markdown supported by GitHub.
+You can install the modified library as follows.
 
-Become acquainted with the [Python-Markdown reference manual](https://pythonhosted.org/Markdown/reference.html).
+~~~
+git clone git@github.com:csusbdt/Python-Markdown.git
+cd Python-Markdown
+sudo python3 setup.py install
+~~~
 
-Use [markdown.markdown](https://pythonhosted.org/Markdown/reference.html#markdown) 
-to convert your site's textual data from Markdown to HTML.
+Test the library with the following.
+
+```
+import markdown
+
+md = markdown.Markdown([
+    "markdown.extensions.wikilinks(base_url=, end_url=.html)",
+    "markdown.extensions.fenced_code"]
+)
+
+text = """
+I'm a __bold__ word in the first paragraph.
+
+I'm a [[Wiki Link]] in the second paragraph.
+
+I'm an [External Link](https://github.com/csusbdt/cpas/wiki) in the third paragraph.
+"""
+
+html = md.convert(text)
+print(html)
+```
 
 Publish your website so that it is accessible over the Internet. (1 week)
+
+You can optionally publish through [[Github Pages]].
 
