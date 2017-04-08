@@ -5,13 +5,20 @@ _CSE 1010 Introduction to Computer Programming_
 Students learn to code using a scripting language such as Python or Javascript.
 Language syntax, basic data types, control flow, functions, classes, data structures,
 command line and graphical user interfaces, application programming interfaces (APIs),
-the automation of data processing.
+automation experiments in one or more contexts.
 (online lecture, 3 hours activity)
 
 ## Activities
 
+__Core activities__
+
 * [[Install Python]] (0 weeks)
 * [[Learn the Command Line Interface]] (1 week)
 * [[Learn the Python Language]] (9 weeks)
+
+__Elective activities__
+
 * [[Experiment with Simulation]] (1 week) 
 * [[Experiment with 3D]] (3 weeks)
+* [[Experiment with Web Page Generation]] (? week)
+
