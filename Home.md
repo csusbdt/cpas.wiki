@@ -7,7 +7,7 @@ Language syntax, basic data types, control flow, functions, classes, data struct
 command line and graphical user interfaces, application programming interfaces (APIs),
 automation experiments in one or more contexts.  (3 units)
 
-## Activities
+## Course activities
 
 Do 10 weeks of core activities.
 
