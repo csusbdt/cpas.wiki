@@ -28,7 +28,7 @@ The command line tools from Xcode are needed.  If you do not have Xcode, then yo
 
 After installing Xcode, run `xcode-select --install` in the terminal command line to install the command line tools.
 
-You need to install Brew.  Enter `brew` at the command line to see if you have Brew already installed.  If the command isn't found, instal it with the following command.
+You need to install Brew.  Enter `brew` at the command line to see if you have Brew already installed.  If the command isn't found, install it with the following command.
 
 ~~~
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
