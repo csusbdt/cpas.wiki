@@ -6,7 +6,7 @@ Do HTML Dog's [CSS Beginner Tutorial](http://htmldog.com/guides/css/beginner/).
 
 Read [the Wikipedia entry on Markdown](https://en.wikipedia.org/wiki/Markdown).
 
-## Instructions
+## Instructions (1 week)
 
 __Write a Python script that transforms textual data in Markdown into a website.__ (1 week)
 
