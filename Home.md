@@ -1,3 +1,5 @@
+__THIS COURSE IS UNDER DEVELOPMENT.  THIS WIKI IS A WORKING COPY OF EVOLVING COURSE INSTRUCTIONS AND MATERIALS.__
+
 ## Course title and description
 
 _CSE 1010 Introduction to Computer Programming_
@@ -6,8 +8,6 @@ Students learn to code using a scripting language such as Python or Javascript.
 Language syntax, basic data types, control flow, functions, classes, data structures,
 command line and graphical user interfaces, application programming interfaces (APIs),
 automation experiments in one or more contexts.  (3 units)
-
-THIS COURSE IS UNDER DEVELOPMENT.  THIS WIKI IS A WORKING COPY OF EVOLVING COURSE INSTRUCTIONS AND MATERIALS.
 
 ## Course activities
 
