@@ -4,7 +4,7 @@ Do HTML Dog's [HTML Beginner Tutorial](http://htmldog.com/guides/html/beginner/)
 
 Do HTML Dog's [CSS Beginner Tutorial](http://htmldog.com/guides/css/beginner/). (.5 weeks)
 
-Read [the Wikipedia entry on markdown](https://en.wikipedia.org/wiki/Markdown).
+Read [the Wikipedia entry on Markdown](https://en.wikipedia.org/wiki/Markdown).
 
 ## Instructions
 
