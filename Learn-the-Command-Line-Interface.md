@@ -1,5 +1,7 @@
 ## NOTE: This lesson does not work for Windows!!!!!!
 
+__TODO: Add writeup for Windows__
+
 In this course, you need to learn 2 command line interfaces.  You need to learn the command line interface for the console (or terminal) window application of your operating system.  And you need to learn the command line interface of the Python interpreter.
 
 Before starting this activity, see [[Install Python]] to make sure Python is installed on your computer.
