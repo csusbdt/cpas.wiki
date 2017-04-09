@@ -4,6 +4,8 @@ Do HTML Dog's [HTML Beginner Tutorial](http://htmldog.com/guides/html/beginner/)
 
 Do HTML Dog's [CSS Beginner Tutorial](http://htmldog.com/guides/css/beginner/). (.5 weeks)
 
+Read [the Wikipedia entry on markdown](https://en.wikipedia.org/wiki/Markdown).
+
 ## Instructions
 
 __Write a Python script that transforms textual or numeric data into a website.__ (1 week)
