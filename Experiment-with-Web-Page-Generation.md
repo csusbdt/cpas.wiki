@@ -1,5 +1,7 @@
 ## Preparation (1 week)
 
+The code presented in this activity requires Python3.
+
 Do HTML Dog's [HTML Beginner Tutorial](http://htmldog.com/guides/html/beginner/).
 
 Do HTML Dog's [CSS Beginner Tutorial](http://htmldog.com/guides/css/beginner/).
@@ -12,14 +14,17 @@ __Write a Python script that transforms textual data in Markdown into a website.
 
 Your solution should avoid duplication of data and code.
 
-Hints:
+## Publish your website (1 week)
 
-Install the Python-based markdown conversion library
-[Python-Markdown](http://pythonhosted.org/Markdown/index.html).
-I forked the original project to make one small modification:
-I have the wikilinks extension use dashes instead of underscores.
-I did this to better match the markdown supported by GitHub.
-You can install the modified library as follows.
+Publish your website so that it is accessible over the Internet.
+
+## One possible process
+
+In this section, I will explain to you how I solved these problems.
+
+Install the Python-based markdown conversion library [Python-Markdown](http://pythonhosted.org/Markdown/index.html)
+into your Python3 environment.  To do this, I forked the original project to make one small modification:
+I have the wikilinks extension use dashes instead of underscores.  I did this to better match the markdown supported by GitHub.  I used the following to install my fork of the library as follows.
 
 ~~~
 git clone git@github.com:csusbdt/Python-Markdown.git
@@ -34,6 +39,7 @@ import markdown
 
 md = markdown.Markdown([
     "markdown.extensions.wikilinks(base_url=, end_url=.html)",
+    "markdown.extensions.tables",
     "markdown.extensions.fenced_code"]
 )
 
@@ -49,9 +55,12 @@ html = md.convert(text)
 print(html)
 ```
 
-## Publish your website (1 week)
+I plan on publishing my site through GitHub Pages, so I searched for and found [a stylesheet
+that is designed to style HTML that was generated from GitHub-styled Markdown](https://github.com/sindresorhus/github-markdown-css).  The following shows how to import the stylesheet into your HTML file.
 
-Publish your website so that it is accessible over the Internet.
+~~~
+<link rel="stylesheet" href="github-markdown.css">
+~~~
 
-You can optionally publish through [[Github Pages]].
-
+[Here is the script](https://github.com/csusbdt/cpas/blob/master/wiki.py) that I wrote to generate HTML from code
+from a directory with markdown files (ending with *.md).
