@@ -20,6 +20,8 @@ Publish your website so that it is accessible over the Internet.
 
 ## One possible process
 
+__DRAFT__
+
 In this section, I will explain to you how I solved these problems.
 
 Install the Python-based markdown conversion library [Python-Markdown](http://pythonhosted.org/Markdown/index.html)
