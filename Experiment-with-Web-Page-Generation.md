@@ -1,6 +1,8 @@
 ## Preparation
 
-Complete the [[Experiment with HTML]] activity.  (1 week)
+Do HTML Dog's [HTML Beginner Tutorial](http://htmldog.com/guides/html/beginner/). (.5 weeks)
+
+Do HTML Dog's [CSS Beginner Tutorial](http://htmldog.com/guides/css/beginner/). (.5 weeks)
 
 ## Instructions
 
