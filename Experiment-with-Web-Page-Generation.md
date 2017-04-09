@@ -1,14 +1,14 @@
-## Preparation
+## Preparation (1 week)
 
-Do HTML Dog's [HTML Beginner Tutorial](http://htmldog.com/guides/html/beginner/). (.5 weeks)
+Do HTML Dog's [HTML Beginner Tutorial](http://htmldog.com/guides/html/beginner/).
 
-Do HTML Dog's [CSS Beginner Tutorial](http://htmldog.com/guides/css/beginner/). (.5 weeks)
+Do HTML Dog's [CSS Beginner Tutorial](http://htmldog.com/guides/css/beginner/).
 
 Read [the Wikipedia entry on Markdown](https://en.wikipedia.org/wiki/Markdown).
 
 ## Instructions
 
-__Write a Python script that transforms textual or numeric data into a website.__ (1 week)
+__Write a Python script that transforms textual data in Markdown into a website.__ (1 week)
 
 Your solution should avoid duplication of data and code.
 
@@ -49,7 +49,9 @@ html = md.convert(text)
 print(html)
 ```
 
-Publish your website so that it is accessible over the Internet. (1 week)
+## Publish your website (1 week)
+
+Publish your website so that it is accessible over the Internet.
 
 You can optionally publish through [[Github Pages]].
 
