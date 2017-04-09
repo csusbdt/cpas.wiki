@@ -1,4 +1,4 @@
-This page describes how to install Python on your computer.
+This course requires Python3.  This page describes how to install Python 3 on your computer.
 
 ## Windows computers
 
@@ -39,3 +39,7 @@ Now, you can run python3 with the following command.
 ~~~
 python3
 ~~~
+
+See [README.md](https://github.com/csusbdt/cpas/blob/master/README.md) for instructions on how to setup
+and use Python3 in a virtual environment, which you will need to do if you are using the lab machines
+or other machine on which you do not have administrator privileges.
