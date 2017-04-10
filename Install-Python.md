@@ -4,7 +4,7 @@ This course requires Python3.  This page describes how to install Python 3 on yo
 
 If Python is not already installed on your Windows computer, then see the [downloads page](https://wiki.python.org/moin/BeginnersGuide/Download) of the Python Beginner's Guide.
 
-VIDEO of installation, showing how to determine which installation package to download.
+TODO: Video of installation, showing how to determine which installation package to download.
 
 ## OS X and Linux computers
 
