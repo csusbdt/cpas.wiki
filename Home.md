@@ -2,12 +2,15 @@ __THIS COURSE IS UNDER DEVELOPMENT.  THIS WIKI IS A WORKING COPY OF EVOLVING COU
 
 ## Course title and description
 
-_CSE 1010 Introduction to Computer Programming_
+_CSE 1010 Computer Programming in Context_
+
+~~~_CSE 1010 Introduction to Computer Programming_~~~
 
 Students learn to code using a scripting language such as Python or Javascript.
 Language syntax, basic data types, control flow, functions, classes, data structures,
 command line and graphical user interfaces, application programming interfaces (APIs),
-automation experiments in one or more contexts.  (3 units)
+automation experiments in one or more contexts such as animation, simulation, communication, etc. 
+(3 units)
 
 ## Course activities
 
