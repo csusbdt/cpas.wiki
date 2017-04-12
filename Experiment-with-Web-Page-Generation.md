@@ -2,9 +2,10 @@
 
 The code presented in this activity requires Python3.
 
-Do HTML Dog's [HTML Beginner Tutorial](http://htmldog.com/guides/html/beginner/).
+Study or review the material in the following 2 tutorials.
 
-Do HTML Dog's [CSS Beginner Tutorial](http://htmldog.com/guides/css/beginner/).
+* HTML Dog's [HTML Beginner Tutorial](http://htmldog.com/guides/html/beginner/).
+* HTML Dog's [CSS Beginner Tutorial](http://htmldog.com/guides/css/beginner/).
 
 Read [the Wikipedia entry on Markdown](https://en.wikipedia.org/wiki/Markdown).
 
