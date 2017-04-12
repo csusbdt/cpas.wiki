@@ -10,10 +10,14 @@ Read [the Wikipedia entry on Markdown](https://en.wikipedia.org/wiki/Markdown).
 
 ## Instructions (1 week)
 
+Complete an [[Experiment with Markdown]].
+
+___
 __Write a Python script that transforms textual data in Markdown into a website.__ (1 week)
 
 Your solution should avoid duplication of data and code.
 See one possible process described below.
+___
 
 ## Publish your website (1 week)
 
