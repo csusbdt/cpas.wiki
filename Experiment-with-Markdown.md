@@ -2,15 +2,12 @@ __Write a Python script that transforms textual data in Markdown into a website.
 
 Your solution should avoid duplication of data and code.
 
+The following describes one possible process.
 
-## One possible process
+From this point, I will explain to you how I solved this problem.
 
-__DRAFT__
-
-In this section, I will explain to you how I solved these problems.
-
-Install the Python-based markdown conversion library [Python-Markdown](http://pythonhosted.org/Markdown/index.html)
-into your Python3 environment.  To do this, I forked the original project to make one small modification:
+I installed the Python-based markdown conversion library [Python-Markdown](http://pythonhosted.org/Markdown/index.html)
+into my Python3 environment.  To do this, I forked the original project to make one small modification:
 I have the wikilinks extension use dashes instead of underscores.  I did this to better match the markdown supported by GitHub.  I used the following to install my fork of the library as follows.
 
 ~~~
@@ -42,14 +39,11 @@ html = md.convert(text)
 print(html)
 ```
 
-I plan on publishing my site through GitHub Pages, so I searched for and found [a stylesheet
-that is designed to style HTML that was generated from GitHub-styled Markdown](https://github.com/sindresorhus/github-markdown-css).  The following shows how to import the stylesheet into your HTML file.
+I plan to publish my site through GitHub Pages, so I searched and found [a stylesheet
+that is designed to style HTML that was generated from GitHub-styled Markdown](https://github.com/sindresorhus/github-markdown-css).  The following shows how I imported the stylesheet into my HTML file.
 
 ~~~
 <link rel="stylesheet" href="github-markdown.css">
 ~~~
 
-[Here is the script](https://github.com/csusbdt/cpas/blob/master/wiki.py) that I wrote to generate HTML from code
-from a directory with markdown files (ending with *.md).
-
-More explanation to come ...
+[Here is the script](https://github.com/csusbdt/cpas/blob/master/wiki.py) that I wrote to generate HTML from a directory with markdown files, files ending with _*.md_.
