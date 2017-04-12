@@ -12,7 +12,7 @@ Read [the Wikipedia entry on Markdown](https://en.wikipedia.org/wiki/Markdown).
 
 Complete an [[Experiment with Markdown]]. (1 week)
 
-Style your markdown-based site using a CSS framework.
+To style your markdown-based site using a CSS framework, complete [[Experiment with CSS]].
 
 ## Publish your website (1 week)
 
