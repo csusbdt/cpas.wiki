@@ -8,10 +8,11 @@ Do HTML Dog's [CSS Beginner Tutorial](http://htmldog.com/guides/css/beginner/).
 
 Read [the Wikipedia entry on Markdown](https://en.wikipedia.org/wiki/Markdown).
 
-## Instructions (1 week)
+## Options
 
-Complete an [[Experiment with Markdown]].
+Complete an [[Experiment with Markdown]]. (1 week)
 
+Style your markdown-based site using a CSS framework.
 
 ## Publish your website (1 week)
 
