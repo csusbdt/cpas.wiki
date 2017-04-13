@@ -5,7 +5,9 @@
 
 ## Alternative
 
-* [Learn Python the Hard Way](https://learncodethehardway.org/python/)
+Instead of basing this sequence on the Python beginner's guide, 
+I could base it on [Learn Python the Hard Way](https://learncodethehardway.org/python/).
+Need to evaluate both approaches.
 
 ## Assignments
 
