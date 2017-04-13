@@ -1,4 +1,4 @@
-## Preparation (1 week)
+## Preparation
 
 The code presented in this activity requires Python3.
 
@@ -10,7 +10,7 @@ Study or review the material in the following 2 tutorials.
 ## Instructions
 
 Publish your website to the public Internet.
-Either figure this out your own way or complete [[Experiment with Web Publishing]]. (.5 weeks)
+Either figure this out your own way or complete [[Experiment with Web Publishing]]. (1 week)
 
 ## Options
 
