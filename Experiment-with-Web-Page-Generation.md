@@ -23,8 +23,6 @@ Either do this on your own or complete [[Experiment with CSS]].  (1 week)
 
 ## Markdown Options
 
-Read [the Wikipedia entry on Markdown](https://en.wikipedia.org/wiki/Markdown).
-
 To generate a website from textual data in Markdown syntax, complete an [[Experiment with Markdown]]. (1 week)
 
 <s>
