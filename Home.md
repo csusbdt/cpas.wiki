@@ -2,9 +2,9 @@ __THIS COURSE IS UNDER DEVELOPMENT.  THIS WIKI IS A WORKING COPY OF EVOLVING COU
 
 ## Course title and description
 
-_CSE 1010 Computer Programming in Context_
+<s>_CSE 1010 Computer Programming in Context_</s>
 
-<s>_CSE 1010 Introduction to Computer Programming_</s>
+_CSE 1010 Introduction to Computer Programming_
 
 Students learn to code using a scripting language such as Python or Javascript.
 Language syntax, basic data types, control flow, functions, classes, data structures,
