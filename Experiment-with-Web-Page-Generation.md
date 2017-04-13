@@ -17,4 +17,4 @@ To style your markdown-based site using a CSS framework, complete [[Experiment w
 
 To publish your website to the public Internet, complete [[Experiment with Web Publishing]]. (.5 weeks and requires completion of [[Experiment with Markdown]])
 
-To automate the transformation of markdown into published HTML, complete [[Experiment with Sockets]]. (.5 weeks and requires [[Experiment with Web Publishing]])
+To automate the transformation of markdown into published HTML, complete [[Experiment with Sockets]]. (.5 weeks and requires completion of [[Experiment with Web Publishing]])
