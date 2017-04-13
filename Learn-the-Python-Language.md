@@ -3,6 +3,10 @@
 * [beginners guide](https://wiki.python.org/moin/BeginnersGuide)
 * The [Python tutorial](https://docs.python.org/3/tutorial/)
 
+## Alternative
+
+* [Learn Python the Hard Way](https://learncodethehardway.org/python/)
+
 ## Assignments
 
 Study [An Informal Introduction to Python](https://docs.python.org/3/tutorial/introduction.html). (1 week)
