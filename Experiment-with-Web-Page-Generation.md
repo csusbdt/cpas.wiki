@@ -2,7 +2,6 @@
 
 Maybe omit Markdown because students need to focus more on HTML.
 
-
 ## Preparation (1 week)
 
 The code presented in this activity requires Python3.
@@ -14,7 +13,8 @@ Study or review the material in the following 2 tutorials.
 
 # Instructions
 
-To publish your website to the public Internet, complete [[Experiment with Web Publishing]]. (.5 weeks and requires completion of [[Experiment with Markdown]])
+Publish your website to the public Internet.
+Either figure this out your own way or complete [[Experiment with Web Publishing]]. (.5 weeks)
 
 ## Markdown Options
 
