@@ -15,4 +15,6 @@ To generate a website from textual data in Markdown syntax, complete an [[Experi
 
 To style your markdown-based site using a CSS framework, complete [[Experiment with CSS]].  (1 week and requires completion of [[Experiment with Markdown]])
 
-To publish your website to the public Internet, complete [[Experiment with Web Publishing]]. (1 week and requires completion of [[Experiment with Markdown]])
+To publish your website to the public Internet, complete [[Experiment with Web Publishing]]. (.5 weeks and requires completion of [[Experiment with Markdown]])
+
+To automate the transformation of markdown into published HTML, complete [[Experiment with Sockets]]. (.5 weeks)
