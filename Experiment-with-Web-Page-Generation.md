@@ -21,9 +21,8 @@ Either figure this out your own way or complete [[Experiment with Web Publishing
 Style your website using a CSS framework.
 Either do this on your own or complete [[Experiment with CSS]].  (1 week)
 
-## Markdown Options
-
-To generate a website from textual data in Markdown syntax, complete an [[Experiment with Markdown]]. (1 week)
+Generate a website from textual data in Markdown syntax.
+To do this, complete [[Experiment with Markdown]]. (1 week)
 
 <s>
 To automate the transformation of markdown into published HTML, complete [[Experiment with Sockets]]. (.5 weeks and requires completion of [[Experiment with Web Publishing]])
