@@ -1,3 +1,8 @@
+# Change
+
+Maybe omit Markdown because students need to focus more on HTML.
+
+
 ## Preparation (1 week)
 
 The code presented in this activity requires Python3.
