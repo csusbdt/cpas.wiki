@@ -13,11 +13,12 @@ Study or review the material in the following 2 tutorials.
 
 # Instructions
 
-Publish your website to the public Internet. Either figure this out your own way or complete [[Experiment with Web Publishing]]. (.5 weeks)
+Publish your website to the public Internet.
+Either figure this out your own way or complete [[Experiment with Web Publishing]]. (.5 weeks)
 
 ## Options
 
-Style your website using a CSS framework.  
+Style your website using a CSS framework.
 Either do this on your own or complete [[Experiment with CSS]].  (1 week)
 
 ## Markdown Options
