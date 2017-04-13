@@ -16,13 +16,16 @@ Study or review the material in the following 2 tutorials.
 Publish your website to the public Internet.
 Either figure this out your own way or complete [[Experiment with Web Publishing]]. (.5 weeks)
 
+## Options
+
+Style your website using a CSS framework.  
+Either do this on your own or complete [[Experiment with CSS]].  (1 week)
+
 ## Markdown Options
 
 Read [the Wikipedia entry on Markdown](https://en.wikipedia.org/wiki/Markdown).
 
 To generate a website from textual data in Markdown syntax, complete an [[Experiment with Markdown]]. (1 week)
-
-To style your markdown-based site using a CSS framework, complete [[Experiment with CSS]].  (1 week and requires completion of [[Experiment with Markdown]])
 
 <s>
 To automate the transformation of markdown into published HTML, complete [[Experiment with Sockets]]. (.5 weeks and requires completion of [[Experiment with Web Publishing]])
