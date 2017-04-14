@@ -43,3 +43,6 @@ Scene properties:
 * background -- true if the scene will be used as a background to another scene
 * active clip -- not sure what this is
 
+From [Opening Files](https://docs.blender.org/manual/en/dev/data_system/files/open.html):
+
+
