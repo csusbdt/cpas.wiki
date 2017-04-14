@@ -68,3 +68,6 @@ Note that the above command I used is different than the example shown in the Bl
 From [Command Line Arguments](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html) take careful notice of the [Argument Order](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html#argument-order) section.
 
 Study [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html).
+
+_Optional Assignment:_ Create an [Application Template](https://docs.blender.org/manual/en/dev/advanced/app_templates.html) that is used with your scene generation code.
+
