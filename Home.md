@@ -29,3 +29,9 @@ __Elective activities__
 * [[Experiment with Web Page Generation]] (3 weeks)
 * [[Experiment with 3D]] (3 weeks)
 * [[Experiment with Simulation]] (1 week)
+
+## Pedagogy
+
+* Show students how to use _Learning Histories_ to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.
+
+
