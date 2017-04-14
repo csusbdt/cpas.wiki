@@ -66,3 +66,5 @@ On my Mac, I launched Blender from the command line with the following command.
 Note that the above command I used is different than the example shown in the Blender documentation.  You may need to similarly adjust what you read in the documentation.
 
 From [Command Line Arguments](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html) take careful notice of the [Argument Order](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html#argument-order) section.
+
+Study [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html).
