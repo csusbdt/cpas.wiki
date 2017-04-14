@@ -45,4 +45,5 @@ Scene properties:
 
 From [Opening Files](https://docs.blender.org/manual/en/dev/data_system/files/open.html):
 
+> You cannot enter relative paths into a new untitled blend-file. Save it before linking to external files.
 
