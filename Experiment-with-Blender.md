@@ -32,6 +32,6 @@ Read the [Introduction](https://docs.blender.org/manual/en/dev/data_system/intro
 The Blender UI includes an Outliner editor that lets you view the hierarchical structure of the blend-file.
 Various data such as images can be _packed_ in a blend-file.
 Most data in a blend-file is in a _data-block_ although some data is not such as bones, sequence strips and vertex groups.
-
+Use custom property to store arbitrary data in data-blocks, bones, sequence strips.
 
 []()
