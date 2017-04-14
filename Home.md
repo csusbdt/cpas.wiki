@@ -32,6 +32,7 @@ __Elective activities__
 
 ## Pedagogy
 
-* Use _Learning Histories_ to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.
+* Use _Learning Histories_ to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.  (Develop an example.)
+* Apply the scientific method to personal learning tasks.  Students formulate clear hypotheses before running a particular experiment.  (Develop an example.)
 
 
