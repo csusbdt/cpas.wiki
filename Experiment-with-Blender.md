@@ -43,7 +43,18 @@ Scene properties:
 * background -- true if the scene will be used as a background to another scene
 * active clip -- not sure what this is
 
-From [Opening Files](https://docs.blender.org/manual/en/dev/data_system/files/open.html):
+I read [Opening Files](https://docs.blender.org/manual/en/dev/data_system/files/open.html) but have no notes.
 
-> You cannot enter relative paths into a new untitled blend-file. Save it before linking to external files.
+From [Relative Paths](https://docs.blender.org/manual/en/dev/data_system/files/relative_paths.html):
+
+You cannot enter relative paths into a new untitled blend-file. Save it before linking to external files.
+
+From the _Save As_ function, you have the option to select _Remap Relative_ to relocate a blend-file relative to its linked resources.
+
+TODO: Continue from [Importing and Exporting Files](https://docs.blender.org/manual/en/dev/data_system/files/import_export.html).
+
+## [Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html)
+
+Read [Introduction](https://docs.blender.org/manual/en/dev/advanced/command_line/introduction.html)
+to learn how to run Blender from the command line.
 
