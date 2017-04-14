@@ -40,4 +40,4 @@ Use writing to support learning.
 
 Apply the scientific method to personal learning tasks.  Students formulate clear hypotheses before running computer programming experiments.  The results of programming experiments are clearly predicted prior to running the experiment.  Easy-to-knock-off experiments tempt the learner into shallow guessing; experiments should lead to improvements in conceptual understanding within a given problem domain.
 
-Teach how to learn.  This is easy: just show how to do it.  Learn something new with the class.  Demonstrate the creative process of learning.
+Teach how to learn by demonstration. Learn something new with the class.  Demonstrate the creative process of learning.
