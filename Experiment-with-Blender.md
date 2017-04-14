@@ -21,14 +21,17 @@ NOTE: Argument order on the Blender command line is significant.  See documentat
 I would like to define an Application Template to use when creating scripting projects.  See [Application Templates](https://docs.blender.org/manual/en/dev/advanced/app_templates.html) for more info.  Not sure I will get to this.
 
 CONTINUE FROM HERE
-Look at game engine.
 
-[Scripting & Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
+## [Scripting & Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
 
-[Modeling](https://docs.blender.org/manual/en/dev/modeling/index.html) Read partially.
+## [Modeling](https://docs.blender.org/manual/en/dev/modeling/index.html) Read partially.
 
-[Data System](https://docs.blender.org/manual/en/dev/data_system/index.html) Read more carefully.
+## [Data System](https://docs.blender.org/manual/en/dev/data_system/index.html) Read more carefully.
 
-[]()
+Read the [Introduction](https://docs.blender.org/manual/en/dev/data_system/introduction.html).
+The Blender UI includes an Outliner editor that lets you view the hierarchical structure of the blend-file.
+Various data such as images can be _packed_ in a blend-file.
+Most data in a blend-file is in a _data-block_ although some data is not such as bones, sequence strips and vertex groups.
+
 
 []()
