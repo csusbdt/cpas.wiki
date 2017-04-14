@@ -32,7 +32,8 @@ __Elective activities__
 
 ## Pedagogy
 
-* Use _Learning Histories_ to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.  (Develop an example.)
-* Apply the scientific method to personal learning tasks.  Students formulate clear hypotheses before running a particular experiment.  (Develop an example.)
-
-
+* Use note taking to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.  (Develop an example.)
+* Apply the scientific method to personal learning tasks.  Students formulate clear hypotheses before running computer programming experiments.  (Develop an example.)
+* Use writing to support problem solving tasks.  Students write documentation as part of the process of solving computer programming problems.  (Develop an example.)
+* Use writing to support the attainment of skills.  (Example)
+* Use writing to support learning.
