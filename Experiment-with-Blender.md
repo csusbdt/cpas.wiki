@@ -1,4 +1,4 @@
-## Reading History
+## Learning History
 
 [Blender Reference Manual](https://docs.blender.org/manual/en/dev/)
 
