@@ -32,6 +32,6 @@ __Elective activities__
 
 ## Pedagogy
 
-* Show students how to use _Learning Histories_ to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.
+* Use _Learning Histories_ to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.
 
 
