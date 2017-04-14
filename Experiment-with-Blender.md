@@ -71,3 +71,5 @@ Study [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/a
 
 _Optional Assignment:_ Create an [Application Template](https://docs.blender.org/manual/en/dev/advanced/app_templates.html) that is used with your scene generation code.
 
+Make note of [Python Errors](https://docs.blender.org/manual/en/dev/troubleshooting/python.html).
+
