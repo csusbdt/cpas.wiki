@@ -1,10 +1,10 @@
-## Learning History
+## Install
 
-[Blender Reference Manual](https://docs.blender.org/manual/en/dev/)
+[Install Blender](https://docs.blender.org/manual/en/dev/getting_started/installing/index.html).
 
-Top-level starting point of Blender documentation.
+Look at [Blender Reference Manual](https://docs.blender.org/manual/en/dev/), which is the top-level starting point of the Blender documentation.
 
-[Blender Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html)
+I studied [Blender Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html).  The following are my notes.
 
 We can write to the console window from inside Python scripts.
 
