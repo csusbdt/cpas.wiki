@@ -63,3 +63,4 @@ On my Mac, I launched Blender from the command line with the following command.
 /Applications/blender.app/Contents/MacOS/blender
 ~~~
 
+Note that the above command I used is different than the example shown in the Blender documentation.  You may need to similarly adjust what you read in the documentation.
