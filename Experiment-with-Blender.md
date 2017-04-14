@@ -57,4 +57,9 @@ TODO: Continue from [Importing and Exporting Files](https://docs.blender.org/man
 
 Read [Introduction](https://docs.blender.org/manual/en/dev/advanced/command_line/introduction.html)
 to learn how to run Blender from the command line.
+On my Mac, I launched Blender from the command line with the following command.
+
+~~~
+/Applications/blender.app/Contents/MacOS/blender
+~~~
 
