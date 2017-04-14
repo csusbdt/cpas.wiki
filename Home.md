@@ -38,4 +38,4 @@ __Elective activities__
 * Use writing to support the attainment of skills.  (Example)
 * Use writing to support learning.
 
-Teach how to learn.  This is easy: just show how to do it.  Learn something new in front of the class.  Demonstrate the creative process of learning.
+Teach how to learn.  This is easy: just show how to do it.  Learn something new with the class.  Demonstrate the creative process of learning.
