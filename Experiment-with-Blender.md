@@ -73,3 +73,4 @@ _Optional Assignment:_ Create an [Application Template](https://docs.blender.org
 
 Make note of [Python Errors](https://docs.blender.org/manual/en/dev/troubleshooting/python.html).
 
+Use the [Glossary](https://docs.blender.org/manual/en/dev/glossary/index.html) as needed.
