@@ -40,7 +40,7 @@ You cannot enter relative paths into a new untitled blend-file; save it before l
 
 From the _Save As_ function, you have the option to select _Remap Relative_ to relocate a blend-file relative to its linked resources.
 
-TODO: Continue from [Importing and Exporting Files](https://docs.blender.org/manual/en/dev/data_system/files/import_export.html).
+__TODO:__ Continue from [Importing and Exporting Files](https://docs.blender.org/manual/en/dev/data_system/files/import_export.html).
 
 The following are notes I took from
 [Advanced > Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html).
