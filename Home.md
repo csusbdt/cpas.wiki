@@ -37,3 +37,5 @@ __Elective activities__
 * Use writing to support problem solving tasks.  Students write documentation as part of the process of solving computer programming problems.  (Develop an example.)
 * Use writing to support the attainment of skills.  (Example)
 * Use writing to support learning.
+
+Teach how to learn.  This is easy: just show how to do it.  Learn something new in front of the class.  Demonstrate the creative process of learning.
