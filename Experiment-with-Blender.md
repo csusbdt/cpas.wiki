@@ -77,3 +77,6 @@ Read the overview paragraph of the [Introduction to Sculpting](https://docs.blen
 __TODO:__ Read [Render](https://docs.blender.org/manual/en/dev/render/index.html).
 
 Problem: Render text or a simple cube from the command line.
+Use [Halo Rendering](https://docs.blender.org/manual/en/dev/render/blender_render/materials/special_effects/halo.html).
+
+
