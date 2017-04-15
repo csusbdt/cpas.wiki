@@ -87,3 +87,18 @@ Problem: Render text or a simple cube from the command line.
 Use [Halo Rendering](https://docs.blender.org/manual/en/dev/render/blender_render/materials/special_effects/halo.html).
 
 Read [Docs » Render » Workflows » Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html).
+
+## Experiment: Render image of box.
+
+Run Blender and observe a scene that includes a grey box.
+Save the current state as a Blend-file.
+Save it into a convenient location and name the file _box.blend_.
+From the command line, run the following.
+
+~~~
+blender -b box.blend -o ./ -f 1
+~~~
+
+This command will generate an image file named _0001.png_.
+Verify that this file is an image of the Blender scene you saved.
+
