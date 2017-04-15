@@ -2,8 +2,6 @@ __THIS COURSE IS UNDER DEVELOPMENT.  THIS WIKI IS A WORKING COPY OF EVOLVING COU
 
 ## Course title and description
 
-<s>_CSE 1010 Computer Programming in Context_</s>
-
 _CSE 1010 Introduction to Computer Programming_
 
 Students learn to code using a scripting language such as Python or Javascript.
@@ -32,12 +30,11 @@ __Elective activities__
 
 ## Pedagogy
 
-Use writing to support learning.
+This course will use writing to support learning in the following ways.
 
-* Use note taking to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.  (Develop an example.)
+* Use writing to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.  (Develop an example.)
 * Use writing to support problem solving tasks.  Students write documentation as part of the process of solving computer programming problems.  (Develop an example.)
-* Use writing to support the attainment of skills.  (Example)
 
-Apply the scientific method to personal learning tasks.  Students formulate clear hypotheses before running computer programming experiments.  The results of programming experiments are clearly predicted prior to running the experiment.  Easy-to-knock-off experiments tempt the learner into shallow guessing; experiments should lead to improvements in conceptual understanding within a given problem domain.
+Apply the scientific method to personal learning tasks.  Easy-to-knock-off experiments tempt the learner into guessing. However, experiments should lead to improvements in conceptual understanding. To gain this benefit, students need to formulate clear hypotheses based on their conceptual understanding before running computer programming experiments. If the outcome of the experiment is contrary to the prediction, the student needs to adjust their conceptual models.
 
 Teach how to learn by demonstration. Learn something new with the class.  Demonstrate the creative process of learning.
