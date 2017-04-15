@@ -4,6 +4,13 @@
 
 Look at [Blender Reference Manual](https://docs.blender.org/manual/en/dev/), which is the top-level starting point of the Blender documentation.
 
+If you are running under Mac OS X, then you can create an alias to allow easier access to blender from the command line.
+One way to do this is add the following to _.bash_profile_ in your home directory.
+
+~~~
+alias blender=/Applications/blender.app/Contents/MacOS/blender
+~~~ 
+
 Read [Blender Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html).  The following are my notes to myself from this section.
 
 The following is an example of rendering an animation from the command line.
