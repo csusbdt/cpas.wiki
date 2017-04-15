@@ -96,9 +96,9 @@ Save it into a convenient location and name the file _box.blend_.
 From the command line, run the following.
 
 ~~~
-blender -b box.blend -o ./ -f 1
+blender -b box.blend -o ./ -f 0
 ~~~
 
-This command will generate an image file named _0001.png_.
+This command will generate an image file named _0000.png_.
 Verify that this file is an image of the Blender scene you saved.
 
