@@ -106,4 +106,23 @@ The above command uses the blender render engine; try the following to see the r
 blender -b box.blend -o //#.png --engine CYCLES -f 0
 ~~~
 
-## Next challenge: write a script that turns on halo rendering for the box.
+__New challenge:__ write a script that turns on halo rendering for the box.
+
+Let's take a small step towards building the knowledge needed to ultimately complete the new challenge.
+Let's run a trivial Python script through Blender on the command line.
+For this purpose, create _hi.py_ with a single line of Python code: `print('hi')`.
+Test that the script runs as expected.
+
+~~~
+python hi.py
+~~~
+
+The script should display _hi_.
+
+Now have Blender run the script.
+
+~~~
+blender -b -P hi.py
+~~~
+
+This command produces the same result: it displays _hi_ (along with some extra information from Blender).
