@@ -69,3 +69,5 @@ Use the [Glossary](https://docs.blender.org/manual/en/dev/glossary/index.html) a
 
 Do a cursory reading [Modeling](https://docs.blender.org/manual/en/dev/modeling/index.html).
 
+Problem: Create an animation that involves [Text](https://docs.blender.org/manual/en/dev/modeling/texts/index.html).
+
