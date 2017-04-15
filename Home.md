@@ -40,4 +40,16 @@ Apply the scientific method to personal learning tasks.  Easy-to-knock-off exper
 Teach how to learn by demonstration. Learn something new with the class.  Demonstrate the creative process of learning.
 
 All lectures are videos that can be viewed at any time.  On-campus meetings of 3 hours per week are activity sessions
-in which students focus on problem solving, collaboration, research and programming experiments.
+in which students focus on problem solving, collaboration, research and programming experiments.  It is also time
+for examinations and general discussion.
+
+Work on assignments is submitted through sharable workspaces such as Cloud9 or a version control system such as Git.
+
+## Grading
+
+Grades will be based on assignments and written exams.
+
+## Learning Outcomes
+
+* writing intensive?
+* effective study habits
