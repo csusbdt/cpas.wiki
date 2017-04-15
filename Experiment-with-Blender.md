@@ -105,3 +105,5 @@ The above command uses the blender render engine; try the following to see the r
 ~~~
 blender -b box.blend -o //#.png --engine CYCLES -f 0
 ~~~
+
+## Next challenge: write a script that turns on halo rendering for the box.
