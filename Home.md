@@ -7,7 +7,7 @@ _CSE 1010 Introduction to Computer Programming_
 Students learn to code using a scripting language such as Python or Javascript.
 Language syntax, basic data types, control flow, functions, classes, data structures,
 command line and graphical user interfaces, application programming interfaces (APIs),
-automation experiments in one or more contexts such as animation, simulation, Web publishing, etc. 
+automation experiments in one or more problem domains such as animation, simulation, Web publishing, etc. 
 (3 units)
 
 ## Course activities
