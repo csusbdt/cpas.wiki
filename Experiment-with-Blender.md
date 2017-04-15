@@ -74,3 +74,6 @@ Problem: Create an animation that involves [Text](https://docs.blender.org/manua
 Do a cursory reading of [Painting and Sculpting](https://docs.blender.org/manual/en/dev/sculpt_paint/index.html).
 Read the overview paragraph of the [Introduction to Sculpting](https://docs.blender.org/manual/en/dev/sculpt_paint/sculpting/introduction.html).
 
+__TODO:__ Read [Render](https://docs.blender.org/manual/en/dev/render/index.html).
+
+Problem: Render text or a simple cube from the command line.
