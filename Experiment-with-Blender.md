@@ -67,7 +67,9 @@ Make note of [Python Errors](https://docs.blender.org/manual/en/dev/troubleshoot
 
 Use the [Glossary](https://docs.blender.org/manual/en/dev/glossary/index.html) as needed.
 
-Do a cursory reading [Modeling](https://docs.blender.org/manual/en/dev/modeling/index.html).
+Do a cursory reading of [Modeling](https://docs.blender.org/manual/en/dev/modeling/index.html).
 
 Problem: Create an animation that involves [Text](https://docs.blender.org/manual/en/dev/modeling/texts/index.html).
+
+Do a cursory reading of [Painting and Sculpting](https://docs.blender.org/manual/en/dev/sculpt_paint/index.html).
 
