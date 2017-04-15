@@ -53,3 +53,4 @@ Grades will be based on assignments and written exams.
 
 * writing intensive?
 * effective study habits
+* critical thinking
