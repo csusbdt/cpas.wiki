@@ -67,4 +67,5 @@ Make note of [Python Errors](https://docs.blender.org/manual/en/dev/troubleshoot
 
 Use the [Glossary](https://docs.blender.org/manual/en/dev/glossary/index.html) as needed.
 
-__TODO:__ Read [Modeling](https://docs.blender.org/manual/en/dev/modeling/index.html).
+Do a cursory reading [Modeling](https://docs.blender.org/manual/en/dev/modeling/index.html).
+
