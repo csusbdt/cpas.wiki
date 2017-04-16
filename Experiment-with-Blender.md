@@ -152,6 +152,9 @@ Add a syntax error to _move.py_ and run again to see the result.
 You will have errors in your code in the future
 so doing this experiment will show you have these types of errors are reported.
 
+I found [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html)
+useful to learn more about how to run scripts.
+
 
 
 
