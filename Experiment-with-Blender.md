@@ -119,6 +119,8 @@ In the Blender editor, SHIFT-F4 selects Console view and SHIFT-F5 selects 3D vie
 
 
 
+<!--
+
 # TODO:
 
 I'm reading [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
@@ -171,9 +173,9 @@ The following are notes I took from
 
 The scene properties that may be relevant to our problem include the following.
 
-* camera -- currently selected camera
-* background -- true if the scene will be used as a background to another scene
-* active clip -- not sure what this is
+* camera - currently selected camera
+* background - true if the scene will be used as a background to another scene
+* active clip - not sure what this is
 
 The following are notes I took from
 [Data System > Relative Paths](https://docs.blender.org/manual/en/dev/data_system/files/relative_paths.html).
@@ -199,3 +201,5 @@ Do a cursory reading of [Painting and Sculpting](https://docs.blender.org/manual
 Read the overview paragraph of the [Introduction to Sculpting](https://docs.blender.org/manual/en/dev/sculpt_paint/sculpting/introduction.html).
 
 Do a cursory reading of Read [Render](https://docs.blender.org/manual/en/dev/render/index.html).
+
+-->
