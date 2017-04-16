@@ -135,7 +135,8 @@ Run the following code from the Python console to move the cube
 by 3 units in the positive X direction.
 
 ~~~
-cube = D.objects['Cube']
+import bpy
+cube = bpy.data.objects['Cube']
 cube.location.x = 3
 ~~~
 
@@ -146,6 +147,12 @@ Then run the script from the command line as follows.
 ~~~
 blender -b -P move.py -o //#.png -f0
 ~~~
+
+Add a syntax error to _move.py_ and run again to see the result.
+You will have errors in your code in the future
+so doing this experiment will show you have these types of errors are reported.
+
+
 
 
 <!--
