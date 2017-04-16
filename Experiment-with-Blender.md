@@ -29,11 +29,9 @@ when running Blender from the command line.
 ## Get familiar with the documentation
 
 Spend some time with the Blender documentation to get a better idea about what Blender
-can do and how it works.  Here are some areas of the documentation that I looked at
-in order to build this activity.
+can do and how it works.
 
-
-
+* [Blender Reference Manual](https://docs.blender.org/manual/en/dev/index.html)
 
 ## Experiment with the command line
 
