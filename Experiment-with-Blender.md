@@ -86,8 +86,10 @@ For example, you could change _hi.py_ to `xprint('hi')`.
 Read and do the [Docs » Editors » Python Console](https://docs.blender.org/manual/en/dev/editors/python_console.html)
 tutorial.
 
-TODO:
+In the Blender editor, SHIFT-F4 selects the Console view and SHIFT-F5 selects 3D view.
 
+
+# TODO:
 
 I'm reading [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
 and thinking about going through a video tutorial.
