@@ -26,7 +26,7 @@ Note that the above command I used is different than the example shown in the Bl
 Take careful notice of [Argument Order](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html#argument-order)
 when running Blender from the command line.
 
-## Experiment
+## Experiment with the command line
 
 When you first start Blender, it will show a cube.
 This cube is in a scene with a camera pointed at it.
@@ -51,7 +51,7 @@ Verify that this file is an image of the Blender scene you saved.
 The `-b` in the command specifies that Blender is to run in the background.
 In other words, the command will not open the Blender application Window.
 
-You should read the following.
+To better understand Blender's command line operation, read the following.
 
 * [Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html)
 * [Docs » Render » Workflows » Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html)
@@ -62,14 +62,7 @@ The above command uses the blender render engine; try the following to see the r
 blender -b box.blend -o //#.png --engine CYCLES -f 0
 ~~~
 
-__TODO: RESTART FROM HERE__
-
-
-
-__New challenge:__ write a script that turns on halo rendering for the box.
-
-Let's take a small step towards building the knowledge needed to ultimately complete the new challenge.
-Let's run a trivial Python script through Blender on the command line.
+Let's now run a trivial Python script through Blender on the command line.
 For this purpose, create _hi.py_ with a single line of Python code: `print('hi')`.
 Test that the script runs as expected.
 
@@ -87,8 +80,19 @@ blender -b -P hi.py
 
 This command produces the same result: it displays _hi_ (along with some extra information from Blender).
 
+To prepare yourself for eventual problems, repeat the above experiment with a syntax error.
+For example, you could change _hi.py_ to `xprint('hi')`.
 
 
+
+
+
+
+__TODO: RESTART FROM HERE__
+
+
+
+__New challenge:__ write a script that turns on halo rendering for the box.
 
 
 Problem: Render text or a simple cube from the command line.
