@@ -56,16 +56,15 @@ You should read the following.
 * [Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html)
 * [Docs » Render » Workflows » Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html)
 
-
-
-
-
-
 The above command uses the blender render engine; try the following to see the results with the Cycles render engine.
 
 ~~~
 blender -b box.blend -o //#.png --engine CYCLES -f 0
 ~~~
+
+__TODO: RESTART FROM HERE__
+
+
 
 __New challenge:__ write a script that turns on halo rendering for the box.
 
