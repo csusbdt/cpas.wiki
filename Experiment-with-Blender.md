@@ -40,8 +40,7 @@ Save the current state of Blender as a Blend-file.
 Save it into a convenient location and name the file _cube.blend_.
 
 From the command line, run the following to produce the first frame
-of animation (frame 0) 
-
+of animation (frame 0) as seen through the camera.
 
 ~~~
 blender -b cube.blend -o //#.png -f 0
@@ -49,6 +48,18 @@ blender -b cube.blend -o //#.png -f 0
 
 This command will generate an image file named _0.png_.
 Verify that this file is an image of the Blender scene you saved.
+The `-b` in the command specifies that Blender is to run in the background.
+In other words, the command will not open the Blender application Window.
+
+You should read the following.
+
+* [Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html)
+* [Docs » Render » Workflows » Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html)
+
+
+
+
+
 
 The above command uses the blender render engine; try the following to see the results with the Cycles render engine.
 
@@ -84,15 +95,10 @@ This command produces the same result: it displays _hi_ (along with some extra i
 Problem: Render text or a simple cube from the command line.
 Use [Halo Rendering](https://docs.blender.org/manual/en/dev/render/blender_render/materials/special_effects/halo.html).
 
-Read [Docs » Render » Workflows » Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html).
 
 
 
 
-
-
-
-Read [Blender Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html).  The following are my notes to myself from this section.
 
 The following is an example of rendering an animation from the command line.
 
