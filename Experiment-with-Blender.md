@@ -116,10 +116,19 @@ This command produces the same result: it displays _hi_ (along with some extra i
 To prepare yourself for eventual problems, repeat the above experiment with a syntax error.
 For example, you could change _hi.py_ to `xprint('hi')`.
 
+## Experiment with Blender's Python console
+
 Read and do the [Docs » Editors » Python Console](https://docs.blender.org/manual/en/dev/editors/python_console.html)
 tutorial.
 
-In the Blender editor, SHIFT-F4 selects Console view and SHIFT-F5 selects 3D view.
+I found the following hot keys useful when running experiments.
+
+|  hot key | action                        |
+|----------|-------------------------------|
+| SHIFT-F4 | select Console view           |
+| SHIFT-F5 | select 3D view                |
+| F12      | render (what the camera sees) |
+
 
 
 
