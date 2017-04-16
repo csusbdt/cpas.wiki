@@ -85,6 +85,8 @@ For example, you could change _hi.py_ to `xprint('hi')`.
 
 TODO:
 
+Will follow the style rules from [Guidelines for Blender Addons](https://wiki.blender.org/index.php/Dev:Py/Scripts/Guidelines/Addons).
+
 I'm reading [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
 and thinking about going through a video tutorial.
 
