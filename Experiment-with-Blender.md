@@ -1,8 +1,18 @@
+## Reference
+
+* [Blender Reference Manual](https://docs.blender.org/manual/en/dev/)
+
 ## Preparation
 
 [Install Blender](https://docs.blender.org/manual/en/dev/getting_started/installing/index.html).
 
-Look at [Blender Reference Manual](https://docs.blender.org/manual/en/dev/), which is the top-level starting point of the Blender documentation.
+Read [Advanced > Command Line > Introduction](https://docs.blender.org/manual/en/dev/advanced/command_line/introduction.html)
+to learn how to run Blender from the command line.
+On my Mac, I launched Blender from the command line with the following command.
+
+~~~
+/Applications/blender.app/Contents/MacOS/blender
+~~~
 
 If you are running under Mac OS X, then you can create an alias to allow easier access to blender from the command line.
 One way to do this is add the following to _.bash_profile_ in your home directory.
@@ -10,6 +20,77 @@ One way to do this is add the following to _.bash_profile_ in your home director
 ~~~
 alias blender=/Applications/blender.app/Contents/MacOS/blender
 ~~~ 
+
+Note that the above command I used is different than the example shown in the Blender documentation.  You may need to similarly adjust what you read in the documentation.
+
+Take careful notice of [Argument Order](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html#argument-order)
+when running Blender from the command line.
+
+## Experiment
+
+When you first start Blender, it will show a cube.
+This cube is in a scene with a camera pointed at it.
+When you render the scene, you do it through this camera.
+In this experiment, we will generate an image of the cube
+as seen through the camera.
+
+Run Blender and observe the grey box.
+
+Save the current state of Blender as a Blend-file.
+Save it into a convenient location and name the file _cube.blend_.
+
+From the command line, run the following to produce the first frame
+of animation (frame 0) 
+
+
+~~~
+blender -b cube.blend -o //#.png -f 0
+~~~
+
+This command will generate an image file named _0.png_.
+Verify that this file is an image of the Blender scene you saved.
+
+The above command uses the blender render engine; try the following to see the results with the Cycles render engine.
+
+~~~
+blender -b box.blend -o //#.png --engine CYCLES -f 0
+~~~
+
+__New challenge:__ write a script that turns on halo rendering for the box.
+
+Let's take a small step towards building the knowledge needed to ultimately complete the new challenge.
+Let's run a trivial Python script through Blender on the command line.
+For this purpose, create _hi.py_ with a single line of Python code: `print('hi')`.
+Test that the script runs as expected.
+
+~~~
+python hi.py
+~~~
+
+The script should display _hi_.
+
+Now have Blender run the script.
+
+~~~
+blender -b -P hi.py
+~~~
+
+This command produces the same result: it displays _hi_ (along with some extra information from Blender).
+
+
+
+
+
+Problem: Render text or a simple cube from the command line.
+Use [Halo Rendering](https://docs.blender.org/manual/en/dev/render/blender_render/materials/special_effects/halo.html).
+
+Read [Docs » Render » Workflows » Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html).
+
+
+
+
+
+
 
 Read [Blender Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html).  The following are my notes to myself from this section.
 
@@ -49,20 +130,8 @@ You cannot enter relative paths into a new untitled blend-file; save it before l
 
 From the _Save As_ function, you have the option to select _Remap Relative_ to relocate a blend-file relative to its linked resources.
 
-The following are notes I took from
-[Advanced > Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html).
 
-Read [Advanced > Command Line > Introduction](https://docs.blender.org/manual/en/dev/advanced/command_line/introduction.html)
-to learn how to run Blender from the command line.
-On my Mac, I launched Blender from the command line with the following command.
 
-~~~
-/Applications/blender.app/Contents/MacOS/blender
-~~~
-
-Note that the above command I used is different than the example shown in the Blender documentation.  You may need to similarly adjust what you read in the documentation.
-
-Take careful notice of the [Argument Order](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html#argument-order) section.
 
 Read [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html).
 
@@ -80,49 +149,3 @@ Do a cursory reading of [Painting and Sculpting](https://docs.blender.org/manual
 Read the overview paragraph of the [Introduction to Sculpting](https://docs.blender.org/manual/en/dev/sculpt_paint/sculpting/introduction.html).
 
 Do a cursory reading of Read [Render](https://docs.blender.org/manual/en/dev/render/index.html).
-
-Problem: Render text or a simple cube from the command line.
-Use [Halo Rendering](https://docs.blender.org/manual/en/dev/render/blender_render/materials/special_effects/halo.html).
-
-Read [Docs » Render » Workflows » Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html).
-
-## Experiment: Render image of box.
-
-Run Blender and observe a scene that includes a grey box.
-Save the current state as a Blend-file.
-Save it into a convenient location and name the file _box.blend_.
-From the command line, run the following.
-
-~~~
-blender -b box.blend -o //#.png -f 0
-~~~
-
-This command will generate an image file named _0.png_.
-Verify that this file is an image of the Blender scene you saved.
-
-The above command uses the blender render engine; try the following to see the results with the Cycles render engine.
-
-~~~
-blender -b box.blend -o //#.png --engine CYCLES -f 0
-~~~
-
-__New challenge:__ write a script that turns on halo rendering for the box.
-
-Let's take a small step towards building the knowledge needed to ultimately complete the new challenge.
-Let's run a trivial Python script through Blender on the command line.
-For this purpose, create _hi.py_ with a single line of Python code: `print('hi')`.
-Test that the script runs as expected.
-
-~~~
-python hi.py
-~~~
-
-The script should display _hi_.
-
-Now have Blender run the script.
-
-~~~
-blender -b -P hi.py
-~~~
-
-This command produces the same result: it displays _hi_ (along with some extra information from Blender).
