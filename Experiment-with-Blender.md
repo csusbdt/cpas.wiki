@@ -33,6 +33,11 @@ can do and how it works.
 
 * [Blender Reference Manual](https://docs.blender.org/manual/en/dev/index.html)
 
+When working inside Blender's application window,
+it's helpful to know a few hot keys.
+
+* [Blender Hot Keys](https://en.wikibooks.org/wiki/Blender_3D:_HotKeys/All)
+
 ## Experiment with the command line
 
 When you first start Blender, it will show a cube.
