@@ -129,8 +129,23 @@ I found the following hot keys useful when running experiments.
 | SHIFT-F5 | select 3D view                |
 | F12      | render (what the camera sees) |
 
+Render the current view and then use code to change the position of the cube
+and then render again to see the difference.
+Run the following code from the Python console to move the cube
+by 3 units in the positive X direction.
 
+~~~
+cube = D.objects['Cube']
+cube.location.x = 3
+~~~
 
+Now let's see if we can move the cube from the command line.
+Create a script _move.py_ that contains the 2 lines of code above.
+Then run the script from the command line as follows.
+
+~~~
+blender -b -P move.py -o //#.png -f0
+~~~
 
 
 <!--
