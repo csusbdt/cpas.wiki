@@ -83,6 +83,9 @@ This command produces the same result: it displays _hi_ (along with some extra i
 To prepare yourself for eventual problems, repeat the above experiment with a syntax error.
 For example, you could change _hi.py_ to `xprint('hi')`.
 
+TODO:
+
+Read [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html).
 
 
 
@@ -92,12 +95,15 @@ __TODO: RESTART FROM HERE__
 
 
 
+
+
+
+
 __New challenge:__ write a script that turns on halo rendering for the box.
 
 
 Problem: Render text or a simple cube from the command line.
 Use [Halo Rendering](https://docs.blender.org/manual/en/dev/render/blender_render/materials/special_effects/halo.html).
-
 
 
 
@@ -141,8 +147,6 @@ From the _Save As_ function, you have the option to select _Remap Relative_ to r
 
 
 
-
-Read [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html).
 
 _Optional Assignment:_ Create an [Application Template](https://docs.blender.org/manual/en/dev/advanced/app_templates.html) that is used with your scene generation code.
 
