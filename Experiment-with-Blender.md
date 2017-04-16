@@ -93,7 +93,8 @@ and thinking about going through a video tutorial.
 Must check out the [Blender Add-ons Catalog](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts);
 it contains scripts to add geometry and do other interesting things.
 
-
+Read and do the [Docs » Editors » Python Console](https://docs.blender.org/manual/en/dev/editors/python_console.html)
+tutorial.
 
 
 
