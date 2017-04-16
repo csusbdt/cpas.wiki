@@ -85,7 +85,11 @@ For example, you could change _hi.py_ to `xprint('hi')`.
 
 TODO:
 
-Read [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html).
+I'm reading [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
+and thinking about going through a video tutorial.
+
+Must check out the [Blender Add-ons Catalog](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts);
+it contains scripts to add geometry and do other interesting things.
 
 
 
