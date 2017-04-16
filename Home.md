@@ -37,7 +37,7 @@ This course will use writing to support learning in the following ways.
 
 Apply the scientific method to personal learning tasks.  Easy-to-knock-off experiments tempt the learner into guessing. However, experiments should lead to improvements in conceptual understanding. To gain this benefit, students need to formulate clear hypotheses based on their conceptual understanding before running computer programming experiments. If the outcome of the experiment is contrary to the prediction, the student needs to adjust their conceptual models.
 
-Teach how to learn by demonstration. Learn something new with the class.  Demonstrate the creative process of learning.
+Think about and discuss the creative process of learning.  The instructor learns something new with the class.
 
 All lectures are videos that can be viewed at any time.  On-campus meetings of 3 hours per week are activity sessions
 in which students focus on problem solving, collaboration, research and programming experiments.  It is also time
