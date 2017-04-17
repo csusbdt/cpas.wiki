@@ -42,13 +42,9 @@ python3
 
 ## Virtual Python3 environment
 
-If you will work in the lab machines, you may need to setup Python3 to run in a virtual environment.
-At some point, you may need to install a Python module,
-which requires administrator privileges.
-Because you do not have administrator privileges in the lab,
-you will need to do a _local install_ of Python3 and then run it in a _virtual environment_,
-which is an instance of the command line interpreter that can be modified by a non-admin user account.
-
-It is also a good way for a group of developers to work together because it allows the
-developers to create a more uniform development environment.
+If you will work on a machine for which you do not have administrator privileges,
+such as a lab machine on campus, you may need to setup Python3 to run in a virtual environment.
+This will allow you to install Python modules without being an administrator.
+It is also a good way for a group of developers to work together because it allows them
+to work in a more uniform development environment.
 See [[Working in a Python3 Virtual Environment]] for instructions on how to set this up.
