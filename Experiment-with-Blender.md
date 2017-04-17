@@ -82,8 +82,7 @@ bpy.data.objects['Cube'].location.x = 3
 Notice how the cube has been moved.
 Press F12 to render the camera view again and notice again that the cube has been moved.
 
-## ... from command line
-
+## Blend-files
 
 A Blend-file is a Blender data file that stores a collection of scenes
 and possibly other objects.
@@ -93,11 +92,10 @@ You can think of it as Blender's current state.
 You won't need to work with saved Blend-files at this point,
 but if you ever do, the state of Blender can be saved to and read from a Blend-file.
 
-
-
+## Experiment with the command line
 
 Now let's see if we can move the cube from the command line.
-Change _cube.py_ to the following and then run the script from the command line as follows.
+Create file _cube.py_ with the following contents.
 
 ~~~
 import bpy
@@ -108,6 +106,17 @@ cube.location.x = 3
 bpy.data.scenes['Scene'].render.filepath = 'cube.png'
 bpy.ops.render.render(write_still=True)
 ~~~
+
+Try to analyze the code to see what it is doing.
+Observe its effects when run from the command line as follows.
+
+~~~
+blender -b -P cube.py
+~~~
+
+This will generate an image file _cube.png_ that shows the scene as rendered through the camera,
+which is a grey box moved from its original location.
+
 
 I found [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html)
 useful to learn more about how to run scripts.
