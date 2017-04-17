@@ -46,12 +46,7 @@ When you render the scene, you do it through this camera.
 In this experiment, we will generate an image of the cube
 as seen through the camera.
 
-Run Blender and observe the grey box.
-
-<s>
-For the File menu, save the current state of Blender as a Blend-file.
-Save it into a convenient location and name the file _cube.blend_.
-</s>
+Run Blender and observe the grey cube.
 
 From the command line, run the following to produce the first frame
 of animation (frame 0) as seen through the camera.
@@ -110,16 +105,22 @@ Run the script as follows.
 blender -b -P cube.py
 ~~~
 
-This command should produce an image file _cube.png_ that shows the scene as viewed through the scene camera.
+Verify that this command produced an image file _cube.png_in the current directory
+that shows the scene as viewed through the scene camera.
 
-To prepare yourself for eventual problems, repeat the above experiment with a syntax error.
+To prepare yourself for eventual problems, repeat the above experiment with a syntax error in the code.
+Notice how the error is reported to you.
+You will have errors in your code in the future
+so doing this experiment will show you how these types of errors are reported.
 
 ## Experiment with Blender's Python console
 
+In addition to running Python scripts from the command line,
+you can also execute Python code inside Blender's Python Console.
 Read and do the [Docs » Editors » Python Console](https://docs.blender.org/manual/en/dev/editors/python_console.html)
-tutorial.
+tutorial to learn more about this.
 
-I found the following hot keys useful when running experiments.
+While inside the Blender application window, I found the following hot keys useful when running experiments.
 
 |  hot key | action                        |
 |----------|-------------------------------|
@@ -127,28 +128,31 @@ I found the following hot keys useful when running experiments.
 | SHIFT-F5 | select 3D view                |
 | F12      | render (what the camera sees) |
 
-Render the current view and then use code to change the position of the cube
-and then render again to see the difference.
-Run the following code from the Python console to move the cube
-by 3 units in the positive X direction.
+Inside Blender, press F12 to render the current view.
+
+Now, run the following code from the Python console to move the cube
+by 3 units in the positive X direction and then render again.
+Enter the following 2 lines in Blender's Python console.
 
 ~~~
-import bpy
 cube = bpy.data.objects['Cube']
 cube.location.x = 3
 ~~~
 
+Press F12 to render again and observe that the cube has been moved.
+
 Now let's see if we can move the cube from the command line.
-Create a script _move.py_ that contains the 2 lines of code above.
-Then run the script from the command line as follows.
+Change _cube.py_ to the following and then run the script from the command line as follows.
 
 ~~~
-blender -b -P move.py -o //#.png -f0
-~~~
+import bpy
 
-Add a syntax error to _move.py_ and run again to see the result.
-You will have errors in your code in the future
-so doing this experiment will show you have these types of errors are reported.
+cube = bpy.data.objects['Cube']
+cube.location.x = 3
+
+bpy.data.scenes['Scene'].render.filepath = 'cube.png'
+bpy.ops.render.render(write_still=True)
+~~~
 
 I found [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html)
 useful to learn more about how to run scripts.
