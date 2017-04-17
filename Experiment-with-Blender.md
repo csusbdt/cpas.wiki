@@ -165,10 +165,13 @@ It's possible to go further in this direction by
 [building Python as a module](https://wiki.blender.org/index.php/User:Ideasman42/BlenderAsPyModule).
 Doing this will allow you to run your code inside of an IDE that allows break points,
 code completion, etc.
-If I were to try to set this up, I would do a _local install_ and run the resulting build Python
-using the virtual environment mechanism covered earlier.
-However, building Blender as a Python module is not covered in the course.
+If I were to try to set this up, I would do a _local install_ of Python 3.5 to separate it from
+the non-local installation of Python, which has a different version.
+Then, I would access this version of Python through the virtual environment mechanism.
+See [[Working in a Python3 Virtual Environment]] to set this up.
 
+However, building Blender as a Python module is not covered in the course.
+This is an optional activity.
 
 <!--
 
