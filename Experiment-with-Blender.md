@@ -4,6 +4,7 @@
 * [Blender Reference Manual](https://docs.blender.org/manual/en/dev/)
   * [Blender Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html)
   * [Blender Command Line Arguments](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html)
+  * [Blender Python Console](https://docs.blender.org/manual/en/dev/editors/python_console.html)
 * [Blender Hot Keys](https://en.wikibooks.org/wiki/Blender_3D:_HotKeys/All)
 
 ## Installation
@@ -42,7 +43,47 @@ it's helpful to know a few hot keys.
 
 * [Blender Hot Keys](https://en.wikibooks.org/wiki/Blender_3D:_HotKeys/All)
 
-## Experiment with the default Blend-file
+## Experiment with the Blender User Interface
+
+Start Blender and look around.
+Read pieces of the Blender documentation.
+We won't need to know much about how to use Blender through its user interface
+because we will use Blender primarily through its application programming interface (API).
+We will focus on using the Blender API to generate 3D visualizations.
+We will access the functionality of the API by submitting Python scripts to an instance of Blender
+primarily running as a background process, that is, without an application window.
+
+When you start Blender, you see a scene that contains a cube, camera and light source.
+We will use this as our starting point for a series of experiments.
+
+In these experiments, the following hot key sequences will be useful.
+
+|  hot key | action                        |
+|----------|-------------------------------|
+| SHIFT-F4 | select Console view           |
+| SHIFT-F5 | select 3D view                |
+| F12      | render (what the camera sees) |
+
+Inside Blender, press F12 to render the current view.
+Press ESCAPE to exit the render view.
+
+Continue to experiment as follows.
+Have your mouse anywhere inside the large view pane and then
+press SHIFT-F4 to change the view to the Python console.
+Press SHIFT-F5 to change back to the 3D view.
+
+Run the following code from the Python console to move the cube
+by 3 units in the positive X direction.
+
+~~~
+bpy.data.objects['Cube'].location.x = 3
+~~~
+
+Notice how the cube has been moved.
+Press F12 to render the camera view again and notice again that the cube has been moved.
+
+## ... from command line
+
 
 A Blend-file is a Blender data file that stores a collection of scenes
 and possibly other objects.
@@ -52,31 +93,8 @@ You can think of it as Blender's current state.
 You won't need to work with saved Blend-files at this point,
 but if you ever do, the state of Blender can be saved to and read from a Blend-file.
 
-Read and do [Docs » Editors » Python Console](https://docs.blender.org/manual/en/dev/editors/python_console.html).
-This will help you understand how to run Python commands one at a time in immediate mode inside of
-Blender's application window.
 
-While inside the Blender application window, I found the following hot keys useful when running experiments.
 
-|  hot key | action                        |
-|----------|-------------------------------|
-| SHIFT-F4 | select Console view           |
-| SHIFT-F5 | select 3D view                |
-| F12      | render (what the camera sees) |
-
-Inside Blender, press F12 to render the current view.
-Continue to experiment by pressing SHIFT-F4 and SHIFT-F5.
-
-Now, run the following code from the Python console to move the cube
-by 3 units in the positive X direction and then render again.
-Enter the following line in Blender's Python console.
-
-~~~
-bpy.data.objects['Cube'].location.x = 3
-~~~
-
-Notice how the cube has been moved.
-Press F12 to render the camera view again and notice again that the cube has been moved.
 
 Now let's see if we can move the cube from the command line.
 Change _cube.py_ to the following and then run the script from the command line as follows.
