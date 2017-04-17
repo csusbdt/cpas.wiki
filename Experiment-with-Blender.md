@@ -92,6 +92,19 @@ You can think of it as Blender's current state.
 You won't need to work with saved Blend-files at this point,
 but if you ever do, the state of Blender can be saved to and read from a Blend-file.
 
+But there is a concern I read about in
+[Data System > Relative Paths](https://docs.blender.org/manual/en/dev/data_system/files/relative_paths.html)
+that may force us to use Blend-files:
+_You cannot enter relative paths into a new untitled blend-file; save it before linking to external files._
+My concern is that if we use relative paths in our code to refer to linked resources (images, models, etc.),
+then we need to save the Blender's state as a Blend-file.
+I'm guessing that this sets a current location internally.
+It's possible to set this current location using Python;
+I need to do more research on this.
+
+One result is that when you relocate the Blend-file, you need to use the _Save As_ function to store the file
+in the new location.  When you do this, select _Remap Relative_ to relocate a blend-file relative to its linked resources.
+
 ## Experiment with the command line
 
 Now let's see if we can move the cube from the command line.
@@ -228,21 +241,13 @@ blender -b -f 0 -o //#.png
 
 
 
-
-# TODO:
+__TODO: RESTART FROM HERE__
 
 I'm reading [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
 and thinking about going through a video tutorial.
 
 Must check out the [Blender Add-ons Catalog](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts);
 it contains scripts to add geometry and do other interesting things.
-
-
-
-__TODO: RESTART FROM HERE__
-
-
-
 
 
 
