@@ -95,26 +95,24 @@ frame number `-f 0`.
 blender -b -f 0 -o //#.png
 ~~~
 
-Let's now run a trivial Python script through Blender on the command line.
-For this purpose, create _hi.py_ with a single line of Python code: `print('hi')`.
-Test that the script runs as expected.
+Let's now accomplish the same result using a Python script.
+For this purpose, create _cube.py_ with the following lines of code.
 
 ~~~
-python hi.py
+import bpy
+bpy.data.scenes['Scene'].render.filepath = 'cube.png'
+bpy.ops.render.render(write_still=True)
 ~~~
 
-The script should display _hi_.
-
-Now have Blender run the script.
+Run the script as follows.
 
 ~~~
-blender -b -P hi.py
+blender -b -P cube.py
 ~~~
 
-This command produces the same result: it displays _hi_ (along with some extra information from Blender).
+This command should produce an image file _cube.png_ that shows the scene as viewed through the scene camera.
 
 To prepare yourself for eventual problems, repeat the above experiment with a syntax error.
-For example, you could change _hi.py_ to `xprint('hi')`.
 
 ## Experiment with Blender's Python console
 
