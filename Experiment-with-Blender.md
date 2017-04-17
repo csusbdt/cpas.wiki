@@ -159,6 +159,8 @@ and set the z coordinate to 2 (moves the cube up).
 Press Ctrl-D to end interactive mode.
 Verify that the image shows the cube in the new location.
 
+_Optional setup:_
+
 It's possible to go further in this direction by
 [building Python as a module](https://wiki.blender.org/index.php/User:Ideasman42/BlenderAsPyModule).
 Doing this will allow you to run your code inside of an IDE that allows break points,
