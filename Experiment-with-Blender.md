@@ -117,12 +117,16 @@ blender -b -P cube.py
 This will generate an image file _cube.png_ that shows the scene as rendered through the camera,
 which is a grey box moved from its original location.
 
+## Trouble-shooting code
 
-I found [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html)
-useful to learn more about how to run scripts.
-One trick that I learned, which I believe will be useful,
-is how to pause a script to let the user execute Python code.
-Here is an example.
+When a script malfunctions, we need a way to inspect the code at different points of execution.
+If we were running code in an integrated development environment (IDE) such as Visual Studio and XCode,
+we would most likely be able to set break points in the code to pause the program and inspect the state of variables.
+
+Similar to setting break points, we can enter into interactive mode at any point in our code.
+
+I found this approach described in [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html).
+Here is an example of how to pause a script to let the user execute Python code.
 
 ~~~
 import bpy
