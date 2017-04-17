@@ -186,92 +186,23 @@ See [[Working in a Python3 Virtual Environment]] to set this up.
 However, building Blender as a Python module is not covered in the course.
 This is an optional activity.
 
-<!--
-
-__HERE__
-
-
-## Blender Command Line -- OMIT
-
-From the command line, run the following to produce the first frame
-of animation (frame 0) as seen through the camera.
-
-~~~
-blender -b -o //#.png -f 0
-~~~
-
-This command will generate an image file named _0.png_ in the current directory.
-The `-o` argument tells Blender how to name the image file and where to store it.
-The leading `//` tells Blender that the pathname should be considered relative
-to the current directory.  The single has mark `#` tells Blender that you want
-to use a single digit from the frame number in the file name.  The `.png` tells
-Blender what to append onto the frame number when forming the name.
-The result is a file named _0.png_ because we specified frame number 0 with the argument `-f 0`.
-
-After running the command, verify that this file is an image of the default cube that Blender creates
-when it is started without a Blend-file.
-
-The `-b` in the command specifies that Blender is to run in the background.
-In other words, the command will not open the Blender application Window.
-
-To better understand Blender's command line operation, read the following.
-
-* [Command Line](https://docs.blender.org/manual/en/dev/advanced/command_line/index.html)
-* [Docs » Render » Workflows » Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html)
-
-The above command uses the blender render engine; try the following to see the results with the Cycles render engine.
-
-~~~
-blender -b -o //#.png --engine CYCLES -f 0
-~~~
-
-Note that the argument order on the Blender command line is significant.
-Try to run the above commands with the arguments in a different order and observe the result.
-For example, the following command saves the image file in a temporary directory that is not under
-the current directory because the `-o //#.png` argument comes after the argument specifying the
-frame number `-f 0`.
-
-~~~
-blender -b -f 0 -o //#.png
-~~~
-
-
-
-
-
-
-
 __TODO: RESTART FROM HERE__
 
-I'm reading [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
-and thinking about going through a video tutorial.
+The page [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
+contains links to video tutorials on scripting Blender.
 
 Must check out the [Blender Add-ons Catalog](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts);
 it contains scripts to add geometry and do other interesting things.
 
-
-
-
-__New challenge:__ write a script that turns on halo rendering for the box.
-
-
 Problem: Render text or a simple cube from the command line.
 Use [Halo Rendering](https://docs.blender.org/manual/en/dev/render/blender_render/materials/special_effects/halo.html).
 
+_Optional Assignment:_ Create an [Application Template](https://docs.blender.org/manual/en/dev/advanced/app_templates.html) that is used with your scene generation code.
 
-The following is an example of rendering an animation from the command line.
-
-~~~
-blender --background --enable-autoexec myanim.blend --render-anim
-~~~
-
-The _--enable-autoexec_ option will run initialization scripts in myanim.blend.
+Problem: Create an animation that involves [Text](https://docs.blender.org/manual/en/dev/modeling/texts/index.html).
 
 
-
-
-
-The next thing I read was [Data System](https://docs.blender.org/manual/en/dev/data_system/index.html).
+Make note of [Python Errors](https://docs.blender.org/manual/en/dev/troubleshooting/python.html).
 
 The following are notes I took from 
 [Data System > Introduction](https://docs.blender.org/manual/en/dev/data_system/introduction.html).
@@ -279,40 +210,3 @@ The following are notes I took from
 * The Blender UI includes an Outliner editor that lets you view the hierarchical structure of the blend-file.
 * Various data such as images can be _packed_ in a blend-file.
 * Most data in a blend-file is in a _data-block_ although some data is not, such as bones, sequence strips and vertex groups.
-* Use custom properties to store arbitrary data in data-blocks, bones, sequence strips.
-
-The following are notes I took from
-[Data System > Scenes](https://docs.blender.org/manual/en/dev/data_system/scenes/index.html)
-
-The scene properties that may be relevant to our problem include the following.
-
-* camera - currently selected camera
-* background - true if the scene will be used as a background to another scene
-* active clip - not sure what this is
-
-The following are notes I took from
-[Data System > Relative Paths](https://docs.blender.org/manual/en/dev/data_system/files/relative_paths.html).
-
-You cannot enter relative paths into a new untitled blend-file; save it before linking to external files.
-
-From the _Save As_ function, you have the option to select _Remap Relative_ to relocate a blend-file relative to its linked resources.
-
-
-
-
-_Optional Assignment:_ Create an [Application Template](https://docs.blender.org/manual/en/dev/advanced/app_templates.html) that is used with your scene generation code.
-
-Make note of [Python Errors](https://docs.blender.org/manual/en/dev/troubleshooting/python.html).
-
-Use the [Glossary](https://docs.blender.org/manual/en/dev/glossary/index.html) as needed.
-
-Do a cursory reading of [Modeling](https://docs.blender.org/manual/en/dev/modeling/index.html).
-
-Problem: Create an animation that involves [Text](https://docs.blender.org/manual/en/dev/modeling/texts/index.html).
-
-Do a cursory reading of [Painting and Sculpting](https://docs.blender.org/manual/en/dev/sculpt_paint/index.html).
-Read the overview paragraph of the [Introduction to Sculpting](https://docs.blender.org/manual/en/dev/sculpt_paint/sculpting/introduction.html).
-
-Do a cursory reading of Read [Render](https://docs.blender.org/manual/en/dev/render/index.html).
-
--->
