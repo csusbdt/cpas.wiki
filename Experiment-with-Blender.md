@@ -116,14 +116,24 @@ blender -b -P cube.py
 
 This will generate an image file _cube.png_ that shows the scene as rendered through the camera,
 which is a grey box moved from its original location.
+This is the view you saw inside Blender when pressing F12.
+
+To prepare yourself for eventual problems, repeat the above experiment 
+with a syntax error in the code.
+For example, change `import bpy` to `import xbpy` and then try to run the code.
+Notice how the error is reported to you.
+You will have errors in your code in the future
+so doing this experiment will show you how these types of errors are reported.
 
 ## Trouble-shooting code
 
-When a script malfunctions, we need a way to inspect the code at different points of execution.
+When a script has errors, we need a way to inspect the code within it at different points of execution.
 If we were running code in an integrated development environment (IDE) such as Visual Studio and XCode,
-we would most likely be able to set break points in the code to pause the program and inspect the state of variables.
+we would be able to set break points to pause program execution.
+When execution is paused, we can inspect the state of variables or even change their values
+before resuming execution.
 
-Similar to setting break points, we can enter into interactive mode at any point in our code.
+Similar to setting break points in an IDE, we can enter into interactive mode at any point in our code.
 
 I found this approach described in [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html).
 Here is an example of how to pause a script to let the user execute Python code.
@@ -149,20 +159,21 @@ and set the z coordinate to 2 (moves the cube up).
 Press Ctrl-D to end interactive mode.
 Verify that the image shows the cube in the new location.
 
+It's possible to go further in this direction by
+[building Python as a module](https://wiki.blender.org/index.php/User:Ideasman42/BlenderAsPyModule).
+Doing this will allow you to run your code inside of an IDE that allows break points,
+code completion, etc.
+If I were to try to set this up, I would do a _local install_ and run the resulting build Python
+using the virtual environment mechanism covered earlier.
+However, building Blender as a Python module is not covered in the course.
+
+
 <!--
 
 __HERE__
 
 
-## Experiment with the command line
-
-When you first start Blender, it will show a cube.
-This cube is in a scene with a camera pointed at it.
-When you render the scene, you do it through this camera.
-In this experiment, we will generate an image of the cube
-as seen through the camera.
-
-Run Blender and observe the grey cube.
+## Blender Command Line -- OMIT
 
 From the command line, run the following to produce the first frame
 of animation (frame 0) as seen through the camera.
@@ -206,28 +217,10 @@ frame number `-f 0`.
 blender -b -f 0 -o //#.png
 ~~~
 
-Let's now accomplish the same result using a Python script.
-For this purpose, create _cube.py_ with the following lines of code.
 
-~~~
-import bpy
-bpy.data.scenes['Scene'].render.filepath = 'cube.png'
-bpy.ops.render.render(write_still=True)
-~~~
 
-Run the script as follows.
 
-~~~
-blender -b -P cube.py
-~~~
 
-Verify that this command produced an image file _cube.png_in the current directory
-that shows the scene as viewed through the scene camera.
-
-To prepare yourself for eventual problems, repeat the above experiment with a syntax error in the code.
-Notice how the error is reported to you.
-You will have errors in your code in the future
-so doing this experiment will show you how these types of errors are reported.
 
 
 
