@@ -237,3 +237,5 @@ The following are notes I took from
 * The Blender UI includes an Outliner editor that lets you view the hierarchical structure of the blend-file.
 * Various data such as images can be _packed_ in a blend-file.
 * Most data in a blend-file is in a _data-block_ although some data is not, such as bones, sequence strips and vertex groups.
+
+see https://caretdashcaret.com/2014/09/30/how-to-select-an-object-in-blender-using-the-api/
