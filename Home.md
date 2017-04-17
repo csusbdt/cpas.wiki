@@ -24,9 +24,9 @@ Do 5 weeks of elective activities.
 
 __Elective activities__
 
-* [[Experiment with Web Page Generation]] (3 weeks)
-* [[Experiment with 3D]] (3 weeks)
-* [[Experiment with Simulation]] (1 week)
+* [[Experiment with Web Page Generation]] (5 weeks)
+* [[Experiment with 3D]] (5 weeks)
+* [[Experiment with Simulation]] (5 weeks)
 
 ## Pedagogy
 
