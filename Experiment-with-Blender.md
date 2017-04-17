@@ -156,9 +156,30 @@ bpy.ops.render.render(write_still=True)
 
 I found [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html)
 useful to learn more about how to run scripts.
+One trick that I learned, which I believe will be useful,
+is how to pause a script to let the user execute Python code.
+Here is an example.
 
+~~~
+import bpy
+cube = bpy.data.objects['Cube']
+cube.location.x = 3
 
+import code
+namespace = globals().copy()
+namespace.update(locals())
 
+# Enter interactive mode; press Ctrl-D to terminate.
+code.interact(local=namespace)  
+
+bpy.data.scenes['Scene'].render.filepath = 'cube.png'
+bpy.ops.render.render(write_still=True)
+~~~
+
+When you run this script, try setting the x coordinate back to 0
+and set the y coordinate to 2.
+Press Ctrl-D to end interactive mode.
+Verify that the image shows the cube in the new location.
 
 <!--
 
