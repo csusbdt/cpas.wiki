@@ -177,7 +177,7 @@ bpy.ops.render.render(write_still=True)
 ~~~
 
 When you run this script, try setting the x coordinate back to 0
-and set the y coordinate to 2.
+and set the z coordinate to 2 (moves the cube up).
 Press Ctrl-D to end interactive mode.
 Verify that the image shows the cube in the new location.
 
