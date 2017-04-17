@@ -4,6 +4,7 @@
 * [Blender Reference Manual](https://docs.blender.org/manual/en/dev/)
   * [Blender Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html)
   * [Blender Command Line Arguments](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html)
+* [Blender Hot Keys](https://en.wikibooks.org/wiki/Blender_3D:_HotKeys/All)
 
 ## Installation
 
@@ -47,10 +48,13 @@ A Blend-file is a Blender data file that stores a collection of scenes
 and possibly other objects.
 When you start Blender, a default Blend-file is automatically loaded.
 However, it doesn't yet refer to a saved file.
-We won't need to work with saved Blend-files at this point,
+You can think of it as Blender's current state.
+You won't need to work with saved Blend-files at this point,
 but if you ever do, the state of Blender can be saved to and read from a Blend-file.
 
+
 __HERE__
+
 
 ## Experiment with the command line
 
