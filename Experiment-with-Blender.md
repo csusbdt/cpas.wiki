@@ -186,6 +186,8 @@ See [[Working in a Python3 Virtual Environment]] to set this up.
 However, building Blender as a Python module is not covered in the course.
 This is an optional activity.
 
+---
+
 __TODO: RESTART FROM HERE__
 
 The page [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
