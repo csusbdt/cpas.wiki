@@ -62,6 +62,7 @@ In these experiments, the following hot key sequences will be useful.
 |----------|-------------------------------|
 | SHIFT-F4 | select Console view           |
 | SHIFT-F5 | select 3D view                |
+| SHIFT-F9 | select Outliner view          |
 | F12      | render (what the camera sees) |
 
 Inside Blender, press F12 to render the current view.
@@ -72,6 +73,16 @@ Have your mouse anywhere inside the large view pane and then
 press SHIFT-F4 to change the view to the Python console.
 Press SHIFT-F5 to change back to the 3D view.
 
+Press SHIFT-F9 to go into the Outliner view.
+(Make sure the mouse pointer is inside of the panel you want the Outliner
+view to appear in.)
+Experiment by selecting other objects in the scene, such as the camera or the lamp.
+After selecting a different object, press SHIFT-F5 to go to 3D view.
+Observe how the selection has changed.
+The Outliner view provides a hierarchical view of the contents of the current scene.
+
+## Experiment with Blender's Python console
+
 Run the following code from the Python console to move the cube
 by 3 units in the positive X direction.
 
@@ -81,6 +92,15 @@ bpy.data.objects['Cube'].location.x = 3
 
 Notice how the cube has been moved.
 Press F12 to render the camera view again and notice again that the cube has been moved.
+
+Now do the following experiment to understand how object locations can be viewed and changed
+from the Blender's user interface.
+Make sure that the cube is the currently selected object (the _active object_).
+Switch to 3D view and look at the tabbed panels to the left of the area.
+Make sure the Tools tab is selected.
+Under Transform, click on the Translate button.
+Observe the X, Y and Z values that are displayed for the object translation.
+Experiment with changing these values.
 
 ## Blend-files
 
