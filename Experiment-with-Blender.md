@@ -1,6 +1,7 @@
 ## Reference
 
 * [Blender Reference Manual](https://docs.blender.org/manual/en/dev/)
+* [Blender API documentation](https://docs.blender.org/api/blender_python_api_current/)
 
 ## Installation
 
