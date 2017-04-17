@@ -8,7 +8,7 @@ To create and work in a Python3 virtual environment,
 see [28.3. venv — Creation of virtual environments](https://docs.python.org/3/library/venv.html).
 Here are my notes.
 
-Run the following.
+Run the following in a directory where you have write permissions.
 
 ~~~
 python3 -m venv env
@@ -23,10 +23,9 @@ To work in the environment, activate the environment as follows.
 source env/bin/activate
 ~~~
 
-After activation, pip will install new modules into _env_.
-
-Also, installation such as the following will result in 
-installation into the virtual environment.
+After activation, Python modules will be installed into _env_.
+Specifically, the following commands will store the Python-Markdown module
+under _env/lib/python3.6/site-packages_.
 
 ~~~
 git clone git@github.com:csusbdt/Python-Markdown.git
