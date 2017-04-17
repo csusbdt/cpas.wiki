@@ -38,6 +38,17 @@ it's helpful to know a few hot keys.
 
 * [Blender Hot Keys](https://en.wikibooks.org/wiki/Blender_3D:_HotKeys/All)
 
+## Experiment with the default Blend-file
+
+A Blend-file is a Blender data file that stores a collection of scenes
+and possibly other objects.
+When you start Blender, a default Blend-file is automatically loaded.
+However, it doesn't yet refer to a saved file.
+We won't need to work with saved Blend-files at this point,
+but if you ever do, the state of Blender can be saved to and read from a Blend-file.
+
+__HERE__
+
 ## Experiment with the command line
 
 When you first start Blender, it will show a cube.
