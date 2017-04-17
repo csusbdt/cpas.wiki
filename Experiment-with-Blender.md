@@ -43,7 +43,7 @@ it's helpful to know a few hot keys.
 
 * [Blender Hot Keys](https://en.wikibooks.org/wiki/Blender_3D:_HotKeys/All)
 
-## Experiment with the Blender User Interface
+## Experiment with the Blender user interface
 
 Start Blender and look around.
 Read pieces of the Blender documentation.
