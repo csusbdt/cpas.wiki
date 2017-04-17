@@ -102,6 +102,11 @@ Under Transform, click on the Translate button.
 Observe the X, Y and Z values that are displayed for the object translation.
 Experiment with changing these values.
 
+__TODO:__
+
+To become familiar with other operations you can perform in code,
+see [Operators (bpy.ops)](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html).
+
 ## Blend-files
 
 A Blend-file is a Blender data file that stores a collection of scenes
