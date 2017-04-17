@@ -2,6 +2,8 @@
 
 * [Blender Reference Manual](https://docs.blender.org/manual/en/dev/)
 * [Blender API documentation](https://docs.blender.org/api/blender_python_api_current/)
+* [Blender Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html)
+* [Blender Command Line Arguments](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html)
 
 ## Installation
 
