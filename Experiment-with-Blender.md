@@ -52,6 +52,72 @@ You can think of it as Blender's current state.
 You won't need to work with saved Blend-files at this point,
 but if you ever do, the state of Blender can be saved to and read from a Blend-file.
 
+Read and do [Docs » Editors » Python Console](https://docs.blender.org/manual/en/dev/editors/python_console.html).
+This will help you understand how to run Python commands one at a time in immediate mode inside of
+Blender's application window.
+
+While inside the Blender application window, I found the following hot keys useful when running experiments.
+
+|  hot key | action                        |
+|----------|-------------------------------|
+| SHIFT-F4 | select Console view           |
+| SHIFT-F5 | select 3D view                |
+| F12      | render (what the camera sees) |
+
+Inside Blender, press F12 to render the current view.
+Continue to experiment by pressing SHIFT-F4 and SHIFT-F5.
+
+Now, run the following code from the Python console to move the cube
+by 3 units in the positive X direction and then render again.
+Enter the following line in Blender's Python console.
+
+~~~
+bpy.data.objects['Cube'].location.x = 3
+~~~
+
+Notice how the cube has been moved.
+Press F12 to render the camera view again and notice again that the cube has been moved.
+
+Now let's see if we can move the cube from the command line.
+Change _cube.py_ to the following and then run the script from the command line as follows.
+
+~~~
+import bpy
+
+cube = bpy.data.objects['Cube']
+cube.location.x = 3
+
+bpy.data.scenes['Scene'].render.filepath = 'cube.png'
+bpy.ops.render.render(write_still=True)
+~~~
+
+I found [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html)
+useful to learn more about how to run scripts.
+One trick that I learned, which I believe will be useful,
+is how to pause a script to let the user execute Python code.
+Here is an example.
+
+~~~
+import bpy
+cube = bpy.data.objects['Cube']
+cube.location.x = 3
+
+import code
+namespace = globals().copy()
+namespace.update(locals())
+
+# Enter interactive mode; press Ctrl-D to terminate.
+code.interact(local=namespace)  
+
+bpy.data.scenes['Scene'].render.filepath = 'cube.png'
+bpy.ops.render.render(write_still=True)
+~~~
+
+When you run this script, try setting the x coordinate back to 0
+and set the z coordinate to 2 (moves the cube up).
+Press Ctrl-D to end interactive mode.
+Verify that the image shows the cube in the new location.
+
 
 __HERE__
 
@@ -130,74 +196,6 @@ To prepare yourself for eventual problems, repeat the above experiment with a sy
 Notice how the error is reported to you.
 You will have errors in your code in the future
 so doing this experiment will show you how these types of errors are reported.
-
-## Experiment with Blender's Python console
-
-In addition to running Python scripts from the command line,
-you can also execute Python code inside Blender's Python Console.
-Read and do the [Docs » Editors » Python Console](https://docs.blender.org/manual/en/dev/editors/python_console.html)
-tutorial to learn more about this.
-
-While inside the Blender application window, I found the following hot keys useful when running experiments.
-
-|  hot key | action                        |
-|----------|-------------------------------|
-| SHIFT-F4 | select Console view           |
-| SHIFT-F5 | select 3D view                |
-| F12      | render (what the camera sees) |
-
-Inside Blender, press F12 to render the current view.
-
-Now, run the following code from the Python console to move the cube
-by 3 units in the positive X direction and then render again.
-Enter the following 2 lines in Blender's Python console.
-
-~~~
-cube = bpy.data.objects['Cube']
-cube.location.x = 3
-~~~
-
-Press F12 to render again and observe that the cube has been moved.
-
-Now let's see if we can move the cube from the command line.
-Change _cube.py_ to the following and then run the script from the command line as follows.
-
-~~~
-import bpy
-
-cube = bpy.data.objects['Cube']
-cube.location.x = 3
-
-bpy.data.scenes['Scene'].render.filepath = 'cube.png'
-bpy.ops.render.render(write_still=True)
-~~~
-
-I found [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html)
-useful to learn more about how to run scripts.
-One trick that I learned, which I believe will be useful,
-is how to pause a script to let the user execute Python code.
-Here is an example.
-
-~~~
-import bpy
-cube = bpy.data.objects['Cube']
-cube.location.x = 3
-
-import code
-namespace = globals().copy()
-namespace.update(locals())
-
-# Enter interactive mode; press Ctrl-D to terminate.
-code.interact(local=namespace)  
-
-bpy.data.scenes['Scene'].render.filepath = 'cube.png'
-bpy.ops.render.render(write_still=True)
-~~~
-
-When you run this script, try setting the x coordinate back to 0
-and set the z coordinate to 2 (moves the cube up).
-Press Ctrl-D to end interactive mode.
-Verify that the image shows the cube in the new location.
 
 <!--
 
