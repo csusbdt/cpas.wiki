@@ -49,8 +49,10 @@ Work on assignments is submitted through sharable workspaces such as Cloud9 or a
 
 Grades will be based on assignments and written exams.
 
-## Learning Outcomes
+## General Education Learning Outcomes
 
-* writing intensive?
-* effective study habits
-* critical thinking
+* Learning How to Learn/Metacognition - Develop awareness of their learning processes, becoming reflective, self-directed learners who are able to apply and adapt their processes of learning in new contexts.
+* Thinking Critically - Think critically, evaluate, analyze, and solve problems employing multiple methods of reasoning.
+* Critical Literacies - Analyze the ways that information, including quantitative and technological, oral and written, both shape and are shaped by social contexts.
+* Integrative Learning - Become aware of connections and differences across disciplines and learning experiences in order to frame and address ideas and questions they encounter in their lives.
+* Collaboration - Explore and understand multiple perspectives in order to collaborate and communicate effectively, both orally and in writing, across a variety of cultures and contexts.
