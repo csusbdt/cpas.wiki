@@ -51,8 +51,12 @@ Grades will be based on assignments and written exams.
 
 ## General Education Learning Outcomes
 
+This course is being designed to satisfy the A3 Critical Thinking category of the general education program.
+The GE learning outcomes include the following.
+
 * Learning How to Learn/Metacognition - Develop awareness of their learning processes, becoming reflective, self-directed learners who are able to apply and adapt their processes of learning in new contexts.
 * Thinking Critically - Think critically, evaluate, analyze, and solve problems employing multiple methods of reasoning.
 * Critical Literacies - Analyze the ways that information, including quantitative and technological, oral and written, both shape and are shaped by social contexts.
-* Integrative Learning - Become aware of connections and differences across disciplines and learning experiences in order to frame and address ideas and questions they encounter in their lives.
-* Collaboration - Explore and understand multiple perspectives in order to collaborate and communicate effectively, both orally and in writing, across a variety of cultures and contexts.
+* Ethical Responsibility - Recognize that they are ethically responsible for the impact that their
+ideas, decisions, and actions have upon their lives and local and global communities. 
+
