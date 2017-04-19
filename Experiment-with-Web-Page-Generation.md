@@ -17,7 +17,8 @@ that generates them from files containing textual data in Markdown syntax.
 To do this, complete [[Experiment with Markdown]]. (1 week)
 
 Style your website using a CSS framework.
-Either do this on your own or complete [[Experiment with CSS]].  (1 week)
+Either do this on your own or complete [[Experiment with CSS]].
+Continue to develop and use your website generation script.  (1 week)
 
 <s>
 To automate the transformation of markdown into published HTML, complete [[Experiment with Sockets]]. (.5 weeks and requires completion of [[Experiment with Web Publishing]])
