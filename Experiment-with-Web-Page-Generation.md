@@ -21,4 +21,4 @@ Either do this on your own or complete [[Experiment with CSS]].
 Continue to develop and use your website generation script. (1 week)
 
 Automate the entire process of transforming markdown into published HTML.
-Complete [[Experiment with Sockets]]. (1 week)
+Complete [[Experiment with Sockets]]. Warning: advanced. (1 week)
