@@ -1,5 +1,3 @@
-__THIS COURSE IS UNDER DEVELOPMENT.  THIS WIKI IS A WORKING COPY OF EVOLVING COURSE INSTRUCTIONS AND MATERIALS.__
-
 ## Course title and description
 
 _CSE 1010 Introduction to Computer Programming_
@@ -12,15 +10,13 @@ automation experiments in one or more problem domains such as animation, simulat
 
 ## Course activities
 
-Do 10 weeks of core activities.
+Do 10 weeks of core activities and 5 weeks of elective activities.
 
 __Core activities__
 
 * [[Install Python]] (0 weeks)
 * [[Learn the Command Line Interface]] (1 week)
 * [[Learn the Python Language]] (9 weeks)
-
-Do 5 weeks of elective activities.
 
 __Elective activities__
 
@@ -51,7 +47,7 @@ Grades will be based on assignments and written exams.
 
 ## General Education Learning Outcomes
 
-This course is being designed to satisfy the A3 Critical Thinking category of the general education program.
+This course is designed to satisfy the A3 Critical Thinking category of the general education program.
 The GE learning outcomes include the following.
 
 * Learning How to Learn/Metacognition - Develop awareness of their learning processes, becoming reflective, self-directed learners who are able to apply and adapt their processes of learning in new contexts.
@@ -59,4 +55,3 @@ The GE learning outcomes include the following.
 * Critical Literacies - Analyze the ways that information, including quantitative and technological, oral and written, both shape and are shaped by social contexts.
 * Ethical Responsibility - Recognize that they are ethically responsible for the impact that their
 ideas, decisions, and actions have upon their lives and local and global communities. 
-
