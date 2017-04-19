@@ -3,7 +3,7 @@
 Students learn to code using a scripting language such as Python or Javascript.
 Language syntax, basic data types, control flow, functions, classes, data structures,
 command line and graphical user interfaces, application programming interfaces (APIs),
-automation experiments in one or more problem domains such as animation, simulation, web publishing, etc. 
+automation experiments in one or more application areas such as animation, simulation, web publishing, etc. 
 (3 units)
 
 ## Course activities
@@ -26,8 +26,8 @@ __Elective activities__
 
 This course will use writing to support learning in the following ways.
 
-* Use writing to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.  (Develop an example.)
-* Use writing to support problem solving tasks.  Students write documentation as part of the process of solving computer programming problems.  (Develop an example.)
+* Use writing to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.
+* Use writing to support problem solving tasks.  Students write documentation as part of the process of solving computer programming problems.
 
 Apply the scientific method to personal learning tasks.  Easy-to-knock-off experiments tempt the learner into guessing. However, experiments should lead to improvements in conceptual understanding. To gain this benefit, students need to formulate clear hypotheses based on their conceptual understanding before running computer programming experiments. If the outcome of the experiment is contrary to the prediction, the student needs to adjust their conceptual models.
 
@@ -37,7 +37,7 @@ All lectures are videos that can be viewed at any time.  On-campus meetings of 3
 in which students focus on problem solving, collaboration, research and programming experiments.  It is also time
 for examinations and general discussion.
 
-Work on assignments is submitted through sharable workspaces such as Cloud9 or a version control system such as Git.
+Work on assignments is submitted through sharable workspaces such as Cloud9 or version control systems such as Git.
 
 ## Grading
 
