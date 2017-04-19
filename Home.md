@@ -1,4 +1,4 @@
-## CSE 1010 Introduction to Computer Programming
+# CSE 1010 Introduction to Computer Programming
 
 Students learn to code using a scripting language such as Python or Javascript.
 Language syntax, basic data types, control flow, functions, classes, data structures,
