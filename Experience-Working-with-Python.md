@@ -53,7 +53,7 @@ __Instructions:__
 7. Continue to practice file system commands by devising your own experiments.
 -->
 
-## Experience Working Python
+## Instructions
 
 <!--
 Start the command line interpreter by entering _python_ on the command line.
