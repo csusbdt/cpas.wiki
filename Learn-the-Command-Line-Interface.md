@@ -1,10 +1,17 @@
+<!--
+
 ## NOTE: This lesson does not work for Windows!!!!!!
 
 __TODO: Add writeup for Windows__
 
 In this course, you need to learn 2 command line interfaces.  You need to learn the command line interface for the console (or terminal) window application of your operating system.  And you need to learn the command line interface of the Python interpreter.
+-->
+
 
 Before starting this activity, see [[Install Python]] to make sure Python is installed on your computer.
+
+
+-->
 
 At a minimum, you should learn the following UNIX commands for this course.
 
@@ -45,14 +52,18 @@ __Instructions:__
 5. Create a copy of hi.py named _bye.py_.  Change bye.py so that it prints _bye_ instead of _hi_.
 6. Create a subfolder under `~/cse0101` named `lab1` and move hi.py and bye.py into it.
 7. Continue to practice file system commands by devising your own experiments.
+-->
 
-### Experience Working Python
+## Experience Working Python
 
+<!--
 Start the command line interpreter by entering _python_ on the command line.
-
 ~~~
 python
 ~~~
+-->
+
+Start the Python command line interpreter.  (See Python website.)
 
 You can recognize the Python command line by the prompt `>>>`.
 
