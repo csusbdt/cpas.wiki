@@ -12,8 +12,7 @@ Do 10 weeks of core activities and 5 weeks of elective activities.
 
 __Core activities__
 
-* [[Install Python]] (0 weeks)
-* [[Learn the Command Line Interface]] (1 week)
+* [[Experience Working with Python]] (1 week)
 * [[Learn the Python Language]] (9 weeks)
 
 __Elective activities__
