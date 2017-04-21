@@ -36,8 +36,6 @@ All lectures are videos that can be viewed at any time.  On-campus meetings of 3
 in which students focus on problem solving, collaboration, research and programming experiments.  It is also time
 for examinations and general discussion.
 
-Work on assignments is submitted through sharable workspaces such as Cloud9 or version control systems such as Git.
-
 ## Grading
 
 Grades will be based on assignments and written exams.
