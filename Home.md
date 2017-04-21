@@ -44,7 +44,7 @@ for examinations and general discussion.
 
 ## Grading
 
-Grades will be based on assignments and written exams.
+Grades will be based on assignments, quizzes and exams.
 
 ## General Education Learning Outcomes
 
