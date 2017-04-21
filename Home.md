@@ -6,7 +6,7 @@ command line and graphical user interfaces, application programming interfaces (
 automation experiments in one or more application areas such as animation, simulation, web publishing, etc. 
 (3 units)
 
-## Course activities
+## Course Activities
 
 * [[Experience Working with Python]] (1 week)
 * [[Learn the Python Language]] (9 weeks)
