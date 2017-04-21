@@ -8,6 +8,11 @@ automation experiments in one or more application areas such as animation, simul
 
 ## Course activities
 
+* [[Experience Working with Python]] (1 week)
+* [[Learn the Python Language]] (9 weeks)
+* [[Experiment with Blender]] (5 weeks)
+
+<!--
 Do 10 weeks of core activities and 5 weeks of elective activities.
 
 __Core activities__
@@ -20,6 +25,7 @@ __Elective activities__
 * [[Experiment with Web Page Generation]] (5 weeks)
 * [[Experiment with 3D]] (5 weeks)
 * [[Experiment with Simulation]] (5 weeks)
+-->
 
 ## Pedagogy
 
