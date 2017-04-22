@@ -35,6 +35,16 @@ I need to do more research on this.
 One result is that when you relocate the Blend-file, you need to use the _Save As_ function to store the file
 in the new location.  When you do this, select _Remap Relative_ to relocate a blend-file relative to its linked resources.
 
+## Operators
+
+* [Operators - bpy.ops](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html)
+* [bpy.ops.object](https://docs.blender.org/api/blender_python_api_current/bpy.ops.object.html)
+
+## Animation
+
+[Python Driven Animation](http://blenderscripting.blogspot.com/2012/09/python-driven-animaion.html)
+explains how to register a _frame_change_ event handler to move objects prior to the rendering of each frame.
+
 ## Other
 
 The page [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
