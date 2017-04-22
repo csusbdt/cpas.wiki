@@ -7,6 +7,7 @@
   * <s>[Blender Command Line Arguments](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html)</s>
   * [Blender Python Console](https://docs.blender.org/manual/en/dev/editors/python_console.html)
 * [Blender Hot Keys](https://en.wikibooks.org/wiki/Blender_3D:_HotKeys/All)
+* [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html)
 
 |  hot key | action                        |
 |----------|-------------------------------|
