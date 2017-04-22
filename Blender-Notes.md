@@ -52,6 +52,8 @@ Continue from [here](https://blender.stackexchange.com/questions/6082/rendering-
 
 Also, look at [Blender code snippets](Blender Scripts Cookbook).
 
+Also, [ffmpeg: create a video from images](https://superuser.com/questions/624567/ffmpeg-create-a-video-from-images).
+
 ## Operators
 
 * [Operators - bpy.ops](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html)
