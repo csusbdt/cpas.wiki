@@ -8,6 +8,8 @@ automation experiments in one or more application areas such as animation, simul
 
 ## Course Activities
 
+Under development; the following will change.
+
 * [[Experience Working with Python]] (1 week)
 * [[Learn the Python Language]] (9 weeks)
 * [[Experiment with Blender]] (5 weeks)
