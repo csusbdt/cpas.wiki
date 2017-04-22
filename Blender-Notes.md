@@ -1,0 +1,54 @@
+## Reference
+
+* [Blender API documentation](https://docs.blender.org/api/blender_python_api_current/)
+  * [Operators - bpy.ops](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html)
+* [Blender Reference Manual](https://docs.blender.org/manual/en/dev/)
+  * <s>[Blender Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html)</s>
+  * <s>[Blender Command Line Arguments](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html)</s>
+  * [Blender Python Console](https://docs.blender.org/manual/en/dev/editors/python_console.html)
+* [Blender Hot Keys](https://en.wikibooks.org/wiki/Blender_3D:_HotKeys/All)
+
+|  hot key | action                        |
+|----------|-------------------------------|
+| SHIFT-F4 | select Console view           |
+| SHIFT-F5 | select 3D view                |
+| SHIFT-F9 | select Outliner view          |
+| F12      | render (what the camera sees) |
+
+
+To become familiar with other operations you can perform in code,
+see [Operators (bpy.ops)](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html).
+
+## Blend-files
+
+There is a concern I read about in
+[Data System > Relative Paths](https://docs.blender.org/manual/en/dev/data_system/files/relative_paths.html)
+that may force us to use Blend-files:
+
+> You cannot enter relative paths into a new untitled blend-file; save it before linking to external files.
+
+My concern is that if we use relative paths in our code to refer to linked resources (images, models, etc.),
+then we need to save the Blender's state as a Blend-file.
+I'm guessing that this sets a current location internally.
+It's possible to set this current location using Python;
+I need to do more research on this.
+
+One result is that when you relocate the Blend-file, you need to use the _Save As_ function to store the file
+in the new location.  When you do this, select _Remap Relative_ to relocate a blend-file relative to its linked resources.
+
+## Other
+
+The page [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
+contains links to video tutorials on scripting Blender.
+
+Must check out the [Blender Add-ons Catalog](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts);
+it contains scripts to add geometry and do other interesting things.
+
+Problem: Render text or a simple cube from the command line.
+Use [Halo Rendering](https://docs.blender.org/manual/en/dev/render/blender_render/materials/special_effects/halo.html).
+
+Problem: Create an animation that involves [Text](https://docs.blender.org/manual/en/dev/modeling/texts/index.html).
+
+Make note of [Python Errors](https://docs.blender.org/manual/en/dev/troubleshooting/python.html).
+
+see https://caretdashcaret.com/2014/09/30/how-to-select-an-object-in-blender-using-the-api/
