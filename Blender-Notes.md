@@ -56,6 +56,8 @@ Also, [ffmpeg: create a video from images](https://superuser.com/questions/62456
 
 ## Operators
 
+Note: operators return [sets](https://docs.python.org/2/library/sets.html).
+
 * [Operators - bpy.ops](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html)
 * [bpy.ops.object](https://docs.blender.org/api/blender_python_api_current/bpy.ops.object.html)
 
