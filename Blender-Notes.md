@@ -35,6 +35,17 @@ I need to do more research on this.
 One result is that when you relocate the Blend-file, you need to use the _Save As_ function to store the file
 in the new location.  When you do this, select _Remap Relative_ to relocate a blend-file relative to its linked resources.
 
+## Running scripts
+
+To run an external file from the Blender Python console:
+
+~~~
+filename = "/full/path/to/myscript.py"
+exec(compile(open(filename).read(), filename, 'exec'))
+~~~
+
+This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html).
+
 ## Operators
 
 * [Operators - bpy.ops](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html)
