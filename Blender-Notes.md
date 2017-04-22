@@ -48,6 +48,26 @@ This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_pytho
 
 ## Rendering video
 
+~~~
+# To run this script from the Blender Python console,
+# use the following:
+#
+#     filename = '/absolute/path/script.py'
+#     exec(compile(open(filename).read(), filename, 'exec'))
+
+import bpy
+
+cube = bpy.data.objects['Cube']
+cube.location.x = 0
+
+scene = bpy.data.scenes['Scene']
+scene.render.filepath = '//temp/a'
+#scene.render.image_settings.file_format = 'JPEG'
+#scene.render.ffmpeg.codec = 'MPEG4'
+data_context = {"blend_data": bpy.context.blend_data, "scene": scene}
+bpy.ops.render.render(data_context, animation=True)
+~~~
+
 Continue from [here](https://blender.stackexchange.com/questions/6082/rendering-into-video-with-blender-in-python-frames-to-video).
 
 Also, look at [Blender Scripts Cookbook](https://wiki.blender.org/index.php/Dev:Py/Scripts/Cookbook).
