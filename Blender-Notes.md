@@ -14,6 +14,7 @@
 | SHIFT-F5 | select 3D view                |
 | SHIFT-F9 | select Outliner view          |
 | F12      | render (what the camera sees) |
+| Alt-P    | render animation              |
 
 
 To become familiar with other operations you can perform in code,
