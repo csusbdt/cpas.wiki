@@ -12,6 +12,10 @@ automation experiments in one or more application areas such as animation, simul
 * [[Learn the Python Language]] (9 weeks)
 * [[Experiment with Blender]] (5 weeks)
 
+## Notes
+
+* [[Blender Notes]]
+
 <!--
 Do 10 weeks of core activities and 5 weeks of elective activities.
 
