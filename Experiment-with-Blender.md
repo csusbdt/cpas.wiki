@@ -103,8 +103,6 @@ Under Transform, click on the Translate button.
 Observe the X, Y and Z values that are displayed for the object translation.
 Experiment with changing these values.
 
-__TODO:__
-
 To become familiar with other operations you can perform in code,
 see [Operators (bpy.ops)](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html).
 
@@ -211,32 +209,3 @@ See [[Working in a Python3 Virtual Environment]] to set this up.
 
 However, building Blender as a Python module is not covered in the course.
 This is an optional activity.
-
----
-
-__TODO: RESTART FROM HERE__
-
-The page [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
-contains links to video tutorials on scripting Blender.
-
-Must check out the [Blender Add-ons Catalog](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts);
-it contains scripts to add geometry and do other interesting things.
-
-Problem: Render text or a simple cube from the command line.
-Use [Halo Rendering](https://docs.blender.org/manual/en/dev/render/blender_render/materials/special_effects/halo.html).
-
-_Optional Assignment:_ Create an [Application Template](https://docs.blender.org/manual/en/dev/advanced/app_templates.html) that is used with your scene generation code.
-
-Problem: Create an animation that involves [Text](https://docs.blender.org/manual/en/dev/modeling/texts/index.html).
-
-
-Make note of [Python Errors](https://docs.blender.org/manual/en/dev/troubleshooting/python.html).
-
-The following are notes I took from 
-[Data System > Introduction](https://docs.blender.org/manual/en/dev/data_system/introduction.html).
-
-* The Blender UI includes an Outliner editor that lets you view the hierarchical structure of the blend-file.
-* Various data such as images can be _packed_ in a blend-file.
-* Most data in a blend-file is in a _data-block_ although some data is not, such as bones, sequence strips and vertex groups.
-
-see https://caretdashcaret.com/2014/09/30/how-to-select-an-object-in-blender-using-the-api/
