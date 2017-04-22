@@ -17,9 +17,6 @@
 | Alt-P    | render animation              |
 
 
-To become familiar with other operations you can perform in code,
-see [Operators (bpy.ops)](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html).
-
 ## Blend-files
 
 There is a concern I read about in
