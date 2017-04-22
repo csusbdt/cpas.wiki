@@ -49,7 +49,6 @@ This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_pytho
 ## Rendering video
 
 ~~~
-# To run this script from the Blender Python console,
 # use the following:
 #
 #     filename = '/absolute/path/script.py'
@@ -58,13 +57,22 @@ This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_pytho
 import bpy
 
 cube = bpy.data.objects['Cube']
-cube.location.x = 0
+cube.location.x = -3
 
 scene = bpy.data.scenes['Scene']
-scene.render.filepath = '//temp/a'
-#scene.render.image_settings.file_format = 'JPEG'
-#scene.render.ffmpeg.codec = 'MPEG4'
+
+# Make the animation 3 seconds in duration.
+scene.frame_end = scene.render.fps * 3
+
+scene.render.filepath = '//temp/'
+
 data_context = {"blend_data": bpy.context.blend_data, "scene": scene}
+
+def my_handler(scene):
+    cube.location.x = cube.location.x + 1 / scene.render.fps
+
+bpy.app.handlers.frame_change_pre.append(my_handler)
+
 bpy.ops.render.render(data_context, animation=True)
 ~~~
 
