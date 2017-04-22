@@ -34,6 +34,10 @@ This course will use writing to support learning in the following ways.
 * Use writing to support the attainment of skills.  A learning history is a written record of what you read, thought about and experimented with when trying to develop a new skill needed to solve a problem.
 * Use writing to support problem solving tasks.  Students write documentation as part of the process of solving computer programming problems.
 
+Students will maintain a personal wiki to develop their writing skills.
+They will format wiki text using Markdown syntax.
+They may optionally maintain source code in a Git repository.
+
 Apply the scientific method to personal learning tasks.  Easy-to-knock-off experiments tempt the learner into guessing. However, experiments should lead to improvements in conceptual understanding. To gain this benefit, students need to formulate clear hypotheses based on their conceptual understanding before running computer programming experiments. If the outcome of the experiment is contrary to the prediction, the student needs to adjust their conceptual models.
 
 Think about and discuss the creative process of learning.
