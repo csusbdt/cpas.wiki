@@ -1,6 +1,7 @@
 ## Reference
 
 * [Blender API documentation](https://docs.blender.org/api/blender_python_api_current/)
+  * [Operators - bpy.ops](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html)
 * [Blender Reference Manual](https://docs.blender.org/manual/en/dev/)
   * [Blender Command Line](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html)
   * [Blender Command Line Arguments](https://docs.blender.org/manual/en/dev/advanced/command_line/arguments.html)
