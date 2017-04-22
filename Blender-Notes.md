@@ -46,6 +46,10 @@ exec(compile(open(filename).read(), filename, 'exec'))
 
 This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html).
 
+## Rendering video
+
+Continue from [here](https://blender.stackexchange.com/questions/6082/rendering-into-video-with-blender-in-python-frames-to-video).
+
 ## Operators
 
 * [Operators - bpy.ops](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html)
