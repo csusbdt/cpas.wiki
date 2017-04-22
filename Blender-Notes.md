@@ -50,7 +50,7 @@ This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_pytho
 
 Continue from [here](https://blender.stackexchange.com/questions/6082/rendering-into-video-with-blender-in-python-frames-to-video).
 
-Also, look at [Blender code snippets](Blender Scripts Cookbook).
+Also, look at [Blender Scripts Cookbook](https://wiki.blender.org/index.php/Dev:Py/Scripts/Cookbook).
 
 Also, [ffmpeg: create a video from images](https://superuser.com/questions/624567/ffmpeg-create-a-video-from-images).
 
