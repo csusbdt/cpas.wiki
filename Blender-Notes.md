@@ -60,6 +60,26 @@ Continue from [here](https://blender.stackexchange.com/questions/6082/rendering-
 [Python Driven Animation](http://blenderscripting.blogspot.com/2012/09/python-driven-animaion.html)
 explains how to register a _frame_change_ event handler to move objects prior to the rendering of each frame.
 
+~~~
+# To run this script from the Blender Python console,
+# use the following:
+#
+#     filename = '/absolute/path/script.py'
+#     exec(compile(open(filename).read(), filename, 'exec'))
+
+import bpy
+
+cube = bpy.data.objects['Cube']
+cube.location.x = 0
+
+scene = bpy.data.scenes['Scene']
+scene.render.filepath = '//temp/cube'
+scene.render.image_settings.file_format = 'JPEG'
+#scene.render.ffmpeg.codec = 'MPEG4' # don't see any effect
+#bpy.ops.render.render()  # does nothing
+bpy.ops.render.render(write_still=True)
+~~~
+
 ## Other
 
 The page [Scripting and Extending Blender](https://docs.blender.org/manual/en/dev/advanced/scripting/index.html)
