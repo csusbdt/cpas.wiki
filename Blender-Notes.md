@@ -169,9 +169,9 @@ def render():
 The argument `-pix_fmt yuv420p` is needed to produce video playable in OS X.
 See the answer to [this question](https://apple.stackexchange.com/questions/166553/why-wont-video-from-ffmpeg-show-in-quicktime-imovie-or-quick-preview).
 
-I created the following script to run the anim1.py script,
-ues ffmpeg to convert the resulting images to a video file,
-and then open the resulting video for rendering.
+I created the following script to run _anim1.py_,
+use _ffmpeg_ to convert the separate images to video,
+and on success open the video for viewing.
 
 _anim1.sh:_
 ~~~
