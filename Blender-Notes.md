@@ -46,9 +46,10 @@ exec(compile(open(filename).read(), filename, 'exec'))
 
 This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html).
 
-## Rendering video
+## Rendering video, frame handler approach
 
-Here is my solution for generating video completely from script.
+Here is my solution for generating video completely from script
+that does animation by moving scene objects before each frame is captured.
 
 _anim3.py:_
 
@@ -104,7 +105,21 @@ if NOT $?; then exit 1; fi
 open anim3.mp4
 ~~~
 
-old stuff:
+
+## Rendering video, key frame approach
+
+I am still learning how to generate animation by setting key frames.
+
+~~~
+CODE TO COME
+~~~
+
+## Video lectures on Python Blender
+
+* [Intro to Python Scripting in Blender - Boston Meetup Workshop](https://www.youtube.com/watch?v=KNa5kJd2Epo)
+
+
+## old stuff
 
 Continue from [here](https://blender.stackexchange.com/questions/6082/rendering-into-video-with-blender-in-python-frames-to-video).
 
