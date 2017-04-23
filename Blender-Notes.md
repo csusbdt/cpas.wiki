@@ -139,7 +139,6 @@ which explains how to register a _frame_change_ event handler to move objects pr
 
 ~~~
 import bpy
-import subprocess
 import helper
 
 helper.setup()
