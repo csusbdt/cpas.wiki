@@ -76,6 +76,22 @@ bpy.app.handlers.frame_change_pre.append(my_handler)
 bpy.ops.render.render(data_context, animation=True)
 ~~~
 
+To convert image files to video, use the following.
+
+~~~
+ffmpeg  -f image2           \
+        -pattern_type glob  \
+        -framerate 30       \
+        -i '*.png'          \
+        -s 720x480          \
+        -y                  \
+        -pix_fmt yuv420p    \
+        foo.mp4
+~~~
+
+The argument `-pix_fmt yuv420p` is needed to produce video playable in OS X.
+See the answer to [this question](https://apple.stackexchange.com/questions/166553/why-wont-video-from-ffmpeg-show-in-quicktime-imovie-or-quick-preview).
+
 Continue from [here](https://blender.stackexchange.com/questions/6082/rendering-into-video-with-blender-in-python-frames-to-video).
 
 Also, look at [Blender Scripts Cookbook](https://wiki.blender.org/index.php/Dev:Py/Scripts/Cookbook).
