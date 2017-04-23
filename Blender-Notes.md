@@ -46,67 +46,6 @@ exec(compile(open(filename).read(), filename, 'exec'))
 
 This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html).
 
-## Rendering video, frame handler approach
-
-Here is my solution for generating video completely from script
-that does animation by moving scene objects before each frame is captured.
-I developed this code from
-[Python Driven Animation](http://blenderscripting.blogspot.com/2012/09/python-driven-animaion.html),
-which explains how to register a _frame_change_ event handler to move objects prior to the rendering of each frame.
-
-_anim3.py:_
-
-~~~
-import bpy
-import subprocess
-
-cube = bpy.data.objects['Cube']
-cube.location.x = -3
-
-scene = bpy.data.scenes['Scene']
-
-# Make the animation 3 seconds in duration.
-scene.frame_end = scene.render.fps * 3
-
-scene.render.filepath = '//temp/'
-
-data_context = {"blend_data": bpy.context.blend_data, "scene": scene}
-
-def my_handler(scene):
-    # Move cube one unit in the positive X direction per second.
-    cube.location.x = cube.location.x + 1 / scene.render.fps
-
-bpy.app.handlers.frame_change_pre.append(my_handler)
-
-bpy.ops.render.render(data_context, animation=True)
-subprocess.run(["""
-ffmpeg  -f image2           \
-        -pattern_type glob  \
-        -framerate 30       \
-        -i 'temp/*.png'     \
-        -s 720x480          \
-        -y                  \
-        -pix_fmt yuv420p    \
-        anim3.mp4
-"""], shell=True, check=True)
-~~~
-
-I wrote the following script to run _anim3.py_ and on success
-open the generated animation file.
-
-~~~
-rm -f anim4.mp4
-rm -f temp/*.png
-
-/Applications/blender.app/Contents/MacOS/blender -b --python-exit-code 1 -P anim3.py
-
-if [$? -eq "0"]; then
-    open anim3.mp4
-else
-    exit 1
-fi
-~~~
-
 ## Rendering video, key frame approach
 
 I developed the following script to show one way to generate animation by setting key frames.
@@ -185,6 +124,41 @@ export PYTHONPATH=.:$PYTHONPATH
 if [ $? -eq "0" ]; then
     open anim.mp4
 fi
+~~~
+
+## Rendering video, callback approach
+
+As an alternative to creating keyframes,
+I wrote the following to achieve the same result by
+registering an animation frame event handler to be called
+prior to the creation of each frame of animation.
+The handler moves the cube a small amount for each frame.
+I developed this code from
+[Python Driven Animation](http://blenderscripting.blogspot.com/2012/09/python-driven-animaion.html),
+which explains how to register a _frame_change_ event handler to move objects prior to the rendering of each frame.
+
+~~~
+import bpy
+import subprocess
+import helper
+
+helper.setup()
+
+cube = bpy.data.objects['Cube']
+cube.location.x = -3
+
+scene = bpy.data.scenes['Scene']
+
+# Make the animation 3 seconds in duration.
+scene.frame_end = scene.render.fps * 3
+
+def my_handler(scene):
+    # Move cube one unit in the positive X direction per second.
+    cube.location.x = cube.location.x + 1 / scene.render.fps
+
+bpy.app.handlers.frame_change_pre.append(my_handler)
+
+helper.render()
 ~~~
 
 ## Video lectures on Python Blender
