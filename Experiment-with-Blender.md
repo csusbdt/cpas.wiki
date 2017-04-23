@@ -180,11 +180,10 @@ import bpy
 cube = bpy.data.objects['Cube']
 cube.location.x = 3
 
-import code
+# Enter interactive mode; press Ctrl-D to terminate.
 namespace = globals().copy()
 namespace.update(locals())
-
-# Enter interactive mode; press Ctrl-D to terminate.
+import code
 code.interact(local=namespace)  
 
 bpy.data.scenes['Scene'].render.filepath = 'cube.png'
