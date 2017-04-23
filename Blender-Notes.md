@@ -148,5 +148,3 @@ see https://caretdashcaret.com/2014/09/30/how-to-select-an-object-in-blender-usi
 
 Also, look at [Blender Scripts Cookbook](https://wiki.blender.org/index.php/Dev:Py/Scripts/Cookbook).
 
-Also, [ffmpeg: create a video from images](https://superuser.com/questions/624567/ffmpeg-create-a-video-from-images).
-
