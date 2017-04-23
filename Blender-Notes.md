@@ -120,23 +120,12 @@ CODE TO COME
 
 * [Intro to Python Scripting in Blender - Boston Meetup Workshop](https://www.youtube.com/watch?v=KNa5kJd2Epo)
 
-
-## old stuff
-
-[here](https://blender.stackexchange.com/questions/6082/rendering-into-video-with-blender-in-python-frames-to-video).
-
-Also, look at [Blender Scripts Cookbook](https://wiki.blender.org/index.php/Dev:Py/Scripts/Cookbook).
-
-Also, [ffmpeg: create a video from images](https://superuser.com/questions/624567/ffmpeg-create-a-video-from-images).
-
 ## Operators
 
 Note: operators return [sets](https://docs.python.org/2/library/sets.html).
 
 * [Operators - bpy.ops](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html)
 * [bpy.ops.object](https://docs.blender.org/api/blender_python_api_current/bpy.ops.object.html)
-
-
 
 ## Other
 
@@ -154,3 +143,10 @@ Problem: Create an animation that involves [Text](https://docs.blender.org/manua
 Make note of [Python Errors](https://docs.blender.org/manual/en/dev/troubleshooting/python.html).
 
 see https://caretdashcaret.com/2014/09/30/how-to-select-an-object-in-blender-using-the-api/
+
+[here](https://blender.stackexchange.com/questions/6082/rendering-into-video-with-blender-in-python-frames-to-video).
+
+Also, look at [Blender Scripts Cookbook](https://wiki.blender.org/index.php/Dev:Py/Scripts/Cookbook).
+
+Also, [ffmpeg: create a video from images](https://superuser.com/questions/624567/ffmpeg-create-a-video-from-images).
+
