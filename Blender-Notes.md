@@ -91,9 +91,6 @@ ffmpeg  -f image2           \
 """], shell=True, check=True)
 ~~~
 
-The argument `-pix_fmt yuv420p` is needed to produce video playable in OS X.
-See the answer to [this question](https://apple.stackexchange.com/questions/166553/why-wont-video-from-ffmpeg-show-in-quicktime-imovie-or-quick-preview).
-
 I wrote the following script to run _anim3.py_ and on success
 open the generated animation file.
 
@@ -112,11 +109,65 @@ fi
 
 ## Rendering video, key frame approach
 
-I am still learning how to generate animation by setting key frames.
+I developed the following script to show one way to generate animation by setting key frames.
+The script depends on a help module that I also wrote and which follows this code.
+
+_anim1.py:_
+~~~
+import bpy
+import helper
+
+helper.setup()
+
+# Create scene.
+cube = bpy.data.objects['Cube']
+
+# Make the animation 3 seconds.
+scene = bpy.context.scene
+scene.render.fps = 30
+scene.frame_start = 1
+scene.frame_end = 90
+
+# Create first key frame.
+cube.location = [-3, 0, 0]
+cube.keyframe_insert(data_path="location", frame=1)
+cube.location = [3, 0, 0]
+cube.keyframe_insert(data_path="location", frame=90)
+
+helper.render()
+~~~
+
+Here is the helper module.
+
+_helper.py:_
 
 ~~~
-CODE TO COME
+import bpy
+import subprocess
+
+scene = bpy.context.scene
+
+def setup():
+        subprocess.run(["rm -f temp/*"], shell=True, check=True)
+
+def render():
+    scene.render.filepath = '//temp/'
+    bpy.ops.render.render(animation=True)
+    cmd = """
+        ffmpeg  -f image2           \
+                -pattern_type glob  \
+                -framerate 30       \
+                -i 'temp/*.png'     \
+                -s 720x480          \
+                -y                  \
+                -pix_fmt yuv420p    \
+                anim.mp4
+    """
+    subprocess.run([cmd], shell=True, check=True)
 ~~~
+
+The argument `-pix_fmt yuv420p` is needed to produce video playable in OS X.
+See the answer to [this question](https://apple.stackexchange.com/questions/166553/why-wont-video-from-ffmpeg-show-in-quicktime-imovie-or-quick-preview).
 
 ## Video lectures on Python Blender
 
