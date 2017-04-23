@@ -169,6 +169,24 @@ def render():
 The argument `-pix_fmt yuv420p` is needed to produce video playable in OS X.
 See the answer to [this question](https://apple.stackexchange.com/questions/166553/why-wont-video-from-ffmpeg-show-in-quicktime-imovie-or-quick-preview).
 
+I created the following script to run the anim1.py script,
+ues ffmpeg to convert the resulting images to a video file,
+and then open the resulting video for rendering.
+
+_anim1.sh:_
+~~~
+rm -f anim.mp4
+rm -f temp/*.png
+
+export PYTHONPATH=.:$PYTHONPATH
+
+/Applications/blender.app/Contents/MacOS/blender -b --python-exit-code 1 -P anim1.py
+
+if [ $? -eq "0" ]; then
+    open anim.mp4
+fi
+~~~
+
 ## Video lectures on Python Blender
 
 * [Intro to Python Scripting in Blender - Boston Meetup Workshop](https://www.youtube.com/watch?v=KNa5kJd2Epo)
