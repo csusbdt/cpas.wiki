@@ -49,11 +49,6 @@ This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_pytho
 ## Rendering video
 
 ~~~
-# use the following:
-#
-#     filename = '/absolute/path/script.py'
-#     exec(compile(open(filename).read(), filename, 'exec'))
-
 import bpy
 
 cube = bpy.data.objects['Cube']
@@ -69,6 +64,7 @@ scene.render.filepath = '//temp/'
 data_context = {"blend_data": bpy.context.blend_data, "scene": scene}
 
 def my_handler(scene):
+    # Move cube one unit in the positive X direction per second.
     cube.location.x = cube.location.x + 1 / scene.render.fps
 
 bpy.app.handlers.frame_change_pre.append(my_handler)
@@ -86,7 +82,7 @@ ffmpeg  -f image2           \
         -s 720x480          \
         -y                  \
         -pix_fmt yuv420p    \
-        foo.mp4
+        anim.mp4
 ~~~
 
 The argument `-pix_fmt yuv420p` is needed to produce video playable in OS X.
