@@ -48,8 +48,13 @@ This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_pytho
 
 ## Rendering video
 
+Here is my solution for generating video completely from script.
+
+_anim3.py:_
+
 ~~~
 import bpy
+import subprocess
 
 cube = bpy.data.objects['Cube']
 cube.location.x = -3
@@ -70,23 +75,36 @@ def my_handler(scene):
 bpy.app.handlers.frame_change_pre.append(my_handler)
 
 bpy.ops.render.render(data_context, animation=True)
-~~~
-
-To convert image files to video, use the following.
-
-~~~
+subprocess.run(["""
 ffmpeg  -f image2           \
         -pattern_type glob  \
         -framerate 30       \
-        -i '*.png'          \
+        -i 'temp/*.png'     \
         -s 720x480          \
         -y                  \
         -pix_fmt yuv420p    \
-        anim.mp4
+        anim3.mp4
+"""], shell=True, check=True)
 ~~~
 
 The argument `-pix_fmt yuv420p` is needed to produce video playable in OS X.
 See the answer to [this question](https://apple.stackexchange.com/questions/166553/why-wont-video-from-ffmpeg-show-in-quicktime-imovie-or-quick-preview).
+
+I wrote the following script to run _anim3.py_ and on success
+open the generated animation file.
+
+~~~
+rm -f anim4.mp4
+rm -f temp/*.png
+
+/Applications/blender.app/Contents/MacOS/blender -b --python-exit-code 1 -P anim3.py
+
+if NOT $?; then exit 1; fi
+
+open anim3.mp4
+~~~
+
+old stuff:
 
 Continue from [here](https://blender.stackexchange.com/questions/6082/rendering-into-video-with-blender-in-python-frames-to-video).
 
