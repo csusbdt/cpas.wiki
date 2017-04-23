@@ -50,6 +50,9 @@ This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_pytho
 
 Here is my solution for generating video completely from script
 that does animation by moving scene objects before each frame is captured.
+I developed this code from
+[Python Driven Animation](http://blenderscripting.blogspot.com/2012/09/python-driven-animaion.html),
+which explains how to register a _frame_change_ event handler to move objects prior to the rendering of each frame.
 
 _anim3.py:_
 
@@ -105,7 +108,6 @@ if NOT $?; then exit 1; fi
 open anim3.mp4
 ~~~
 
-
 ## Rendering video, key frame approach
 
 I am still learning how to generate animation by setting key frames.
@@ -121,7 +123,7 @@ CODE TO COME
 
 ## old stuff
 
-Continue from [here](https://blender.stackexchange.com/questions/6082/rendering-into-video-with-blender-in-python-frames-to-video).
+[here](https://blender.stackexchange.com/questions/6082/rendering-into-video-with-blender-in-python-frames-to-video).
 
 Also, look at [Blender Scripts Cookbook](https://wiki.blender.org/index.php/Dev:Py/Scripts/Cookbook).
 
@@ -134,30 +136,7 @@ Note: operators return [sets](https://docs.python.org/2/library/sets.html).
 * [Operators - bpy.ops](https://docs.blender.org/api/blender_python_api_current/bpy.ops.html)
 * [bpy.ops.object](https://docs.blender.org/api/blender_python_api_current/bpy.ops.object.html)
 
-## Animation
 
-[Python Driven Animation](http://blenderscripting.blogspot.com/2012/09/python-driven-animaion.html)
-explains how to register a _frame_change_ event handler to move objects prior to the rendering of each frame.
-
-~~~
-# To run this script from the Blender Python console,
-# use the following:
-#
-#     filename = '/absolute/path/script.py'
-#     exec(compile(open(filename).read(), filename, 'exec'))
-
-import bpy
-
-cube = bpy.data.objects['Cube']
-cube.location.x = 0
-
-scene = bpy.data.scenes['Scene']
-scene.render.filepath = '//temp/cube'
-scene.render.image_settings.file_format = 'JPEG'
-#scene.render.ffmpeg.codec = 'MPEG4' # don't see any effect
-#bpy.ops.render.render()  # does nothing
-bpy.ops.render.render(write_still=True)
-~~~
 
 ## Other
 
