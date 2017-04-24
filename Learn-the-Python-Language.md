@@ -35,7 +35,7 @@ Study [Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html). (
 
 Add exception handling to your image file generation code.
 
-Study [Classes](https://docs.python.org/3/tutorial/classes.html).  (2 weeks)
+Study [[Classes]]. 2 weeks
 
 Use classes to re-organize your image generation code into an object-oriented design.
 
