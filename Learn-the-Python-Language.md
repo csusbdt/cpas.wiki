@@ -3,6 +3,9 @@
 * [beginners guide](https://wiki.python.org/moin/BeginnersGuide)
 * The [Python tutorial](https://docs.python.org/3/tutorial/)
 
+Consider assigning: [How To Think Like A Computer Scientist: Learning with Python 3
+](https://www.merlot.org/merlot/viewMaterial.htm?id=468429)
+
 ## Alternative
 
 Instead of basing this sequence on the Python beginner's guide, 
