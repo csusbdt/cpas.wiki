@@ -6,8 +6,6 @@ command line and graphical user interfaces, application programming interfaces (
 automation experiments in one or more application areas such as animation, simulation, web publishing, etc. 
 (3 units)
 
-hi
-
 ## Course Activities
 
 Under development; the following will change.
