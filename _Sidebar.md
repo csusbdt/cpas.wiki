@@ -1,2 +1,2 @@
-* [[Home]]
-* [Target Home](https://csusbdt.github.io/cpas/Home.html)
+* [[index]]
+* [Target Home](https://csusbdt.github.io/cpas/)
