@@ -25,7 +25,7 @@ There is a concern I read about in
 [Data System > Relative Paths](https://docs.blender.org/manual/en/dev/data_system/files/relative_paths.html)
 that may force us to use Blend-files:
 
-You cannot enter relative paths into a new untitled blend-file; save it before linking to external files.
+> You cannot enter relative paths into a new untitled blend-file; save it before linking to external files.
 
 My concern is that if we use relative paths in our code to refer to linked resources (images, models, etc.),
 then we need to save the Blender's state as a Blend-file.
