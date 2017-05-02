@@ -5,7 +5,7 @@ The instructions given here show how to set this up in OS X and Linux.
 I'm not sure of the procedure needed under Windows.
 
 To create and work in a Python3 virtual environment,
-see [28.3. venv — Creation of virtual environments](https://docs.python.org/3/library/venv.html).
+see [28.3. venv &mdash; Creation of virtual environments](https://docs.python.org/3/library/venv.html).
 Here are my notes.
 
 Run the following in a directory where you have write permissions.
