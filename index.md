@@ -44,12 +44,12 @@ Students will maintain a personal wiki to develop their writing skills.
 They will format wiki text using Markdown syntax.
 They may optionally maintain source code in a Git repository.
 
-Apply the scientific method to personal learning tasks.  Easy-to-knock-off experiments tempt the learner into guessing. However, experiments should lead to improvements in conceptual understanding. To gain this benefit, students need to formulate clear hypotheses based on their conceptual understanding before running computer programming experiments. If the outcome of the experiment is contrary to the prediction, the student needs to adjust their conceptual models.
+Apply the scientific method to personal learning tasks.  Easy-to-knock-off experiments tempt the learner into guessing. In contrast, carefully designed experiments should lead to improvements in conceptual understanding. To gain this benefit, students need to formulate clear hypotheses based on their conceptual models before running a computer programming experiment. If the outcome of the experiment is contrary to the prediction, the student needs to adjust their conceptual models.
 
 Think about and discuss the creative process of learning.
 
 All lectures are videos that can be viewed at any time.  On-campus meetings of 3 hours per week are activity sessions
-in which students focus on problem solving, collaboration, research and programming experiments.  It is also time
+in which students focus on problem solving, collaboration, research and computer programming experiments.  It is also time
 for examinations and general discussion.
 
 ## Grading
